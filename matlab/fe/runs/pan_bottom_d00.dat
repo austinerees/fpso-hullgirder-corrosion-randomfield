@@ -1,0 +1,443 @@
+
+                        S T E P       1
+
+
+                                INCREMENT     1
+
+
+ displacements (vx,vy,vz) for set MN and time  0.4000000E-01
+
+      4801 -1.654369E+00  0.000000E+00 -1.647817E+00
+
+ total force (fx,fy,fz) for set END1 and time  0.4000000E-01
+
+       -2.483452E+06 -3.095480E+01 -2.727282E-02
+
+                                INCREMENT     2
+
+
+ displacements (vx,vy,vz) for set MN and time  0.8000000E-01
+
+      4801 -3.308738E+00  0.000000E+00 -2.277023E+00
+
+ total force (fx,fy,fz) for set END1 and time  0.8000000E-01
+
+       -5.159149E+06 -2.900471E+02 -4.807404E-02
+
+                                INCREMENT     3
+
+
+ displacements (vx,vy,vz) for set MN and time  0.1200000E+00
+
+      4801 -4.963107E+00  0.000000E+00 -2.960263E+00
+
+ total force (fx,fy,fz) for set END1 and time  0.1200000E+00
+
+       -7.823238E+06 -6.043008E+02 -6.445319E-04
+
+                                INCREMENT     4
+
+
+ displacements (vx,vy,vz) for set MN and time  0.1600000E+00
+
+      4801 -6.617476E+00  0.000000E+00 -3.706252E+00
+
+ total force (fx,fy,fz) for set END1 and time  0.1600000E+00
+
+       -1.047379E+07 -9.529108E+02 -1.616450E-03
+
+                                INCREMENT     5
+
+
+ displacements (vx,vy,vz) for set MN and time  0.2000000E+00
+
+      4801 -8.271845E+00  0.000000E+00 -4.527505E+00
+
+ total force (fx,fy,fz) for set END1 and time  0.2000000E+00
+
+       -1.310863E+07 -1.258079E+03 -5.765939E-03
+
+                                INCREMENT     6
+
+
+ displacements (vx,vy,vz) for set MN and time  0.2400000E+00
+
+      4801 -9.926214E+00  0.000000E+00 -5.443004E+00
+
+ total force (fx,fy,fz) for set END1 and time  0.2400000E+00
+
+       -1.572535E+07 -1.302582E+03 -2.399846E-01
+
+                                INCREMENT     7
+
+
+ displacements (vx,vy,vz) for set MN and time  0.2800000E+00
+
+      4801 -1.158058E+01  0.000000E+00 -7.039710E+00
+
+ total force (fx,fy,fz) for set END1 and time  0.2800000E+00
+
+       -1.825257E+07  2.134967E+02  1.060275E-02
+
+                                INCREMENT     8
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3200000E+00
+
+      4801 -1.323495E+01  0.000000E+00 -1.989222E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3200000E+00
+
+       -1.869035E+07  7.558980E+01 -1.440384E+01
+
+                                INCREMENT     9
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3300000E+00
+
+      4801 -1.364854E+01  0.000000E+00 -2.260198E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3300000E+00
+
+       -1.829420E+07 -1.114239E+03  1.164545E-01
+
+                                INCREMENT    10
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3400000E+00
+
+      4801 -1.406214E+01  0.000000E+00 -2.532066E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3400000E+00
+
+       -1.778777E+07 -5.607560E+02 -2.734260E-01
+
+                                INCREMENT    11
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3500000E+00
+
+      4801 -1.447573E+01  0.000000E+00 -2.916261E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3500000E+00
+
+       -1.687305E+07 -1.489858E+02  2.587878E-02
+
+                                INCREMENT    12
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3525000E+00
+
+      4801 -1.457913E+01  0.000000E+00 -3.017329E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3525000E+00
+
+       -1.651276E+07 -1.847967E+02  5.129225E-03
+
+                                INCREMENT    13
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3550000E+00
+
+      4801 -1.468252E+01  0.000000E+00 -3.085904E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3550000E+00
+
+       -1.629434E+07 -2.931672E+02 -3.602868E-02
+
+                                INCREMENT    14
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3575000E+00
+
+      4801 -1.478592E+01  0.000000E+00 -3.144064E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3575000E+00
+
+       -1.610320E+07 -3.521157E+02  2.431950E-02
+
+                                INCREMENT    15
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3600000E+00
+
+      4801 -1.488932E+01  0.000000E+00 -3.197627E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3600000E+00
+
+       -1.592095E+07 -5.766118E+02 -9.110153E-03
+
+                                INCREMENT    16
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3637500E+00
+
+      4801 -1.504442E+01  0.000000E+00 -3.264093E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3637500E+00
+
+       -1.574406E+07 -9.421280E+02 -1.151858E-02
+
+                                INCREMENT    17
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3675000E+00
+
+      4801 -1.519951E+01  0.000000E+00 -3.330333E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3675000E+00
+
+       -1.556473E+07 -1.248155E+03 -3.235316E-02
+
+                                INCREMENT    18
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3712500E+00
+
+      4801 -1.535461E+01  0.000000E+00 -3.393510E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3712500E+00
+
+       -1.540328E+07 -1.453364E+03 -2.544591E-02
+
+                                INCREMENT    19
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3768750E+00
+
+      4801 -1.558726E+01  0.000000E+00 -3.476945E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3768750E+00
+
+       -1.525041E+07 -1.678731E+03 -2.420460E-02
+
+                                INCREMENT    20
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3853125E+00
+
+      4801 -1.593623E+01  0.000000E+00 -3.595635E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3853125E+00
+
+       -1.505436E+07 -2.090496E+03 -1.385828E-02
+
+                                INCREMENT    21
+
+
+ displacements (vx,vy,vz) for set MN and time  0.3979687E+00
+
+      4801 -1.645968E+01  0.000000E+00 -3.762626E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.3979687E+00
+
+       -1.477943E+07 -2.683764E+03 -1.096245E-01
+
+                                INCREMENT    22
+
+
+ displacements (vx,vy,vz) for set MN and time  0.4169531E+00
+
+      4801 -1.724486E+01  0.000000E+00 -3.990835E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.4169531E+00
+
+       -1.440745E+07 -3.777562E+03 -2.129552E-02
+
+                                INCREMENT    23
+
+
+ displacements (vx,vy,vz) for set MN and time  0.4359375E+00
+
+      4801 -1.803004E+01  0.000000E+00 -4.198195E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.4359375E+00
+
+       -1.405866E+07 -4.944521E+03 -6.023670E-02
+
+                                INCREMENT    24
+
+
+ displacements (vx,vy,vz) for set MN and time  0.4549219E+00
+
+      4801 -1.881522E+01  0.000000E+00 -4.388079E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.4549219E+00
+
+       -1.375239E+07 -6.401928E+03 -2.655875E-01
+
+                                INCREMENT    25
+
+
+ displacements (vx,vy,vz) for set MN and time  0.4739062E+00
+
+      4801 -1.960039E+01  0.000000E+00 -4.563467E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.4739062E+00
+
+       -1.347831E+07 -7.528105E+03 -1.079068E-02
+
+                                INCREMENT    26
+
+
+ displacements (vx,vy,vz) for set MN and time  0.5023828E+00
+
+      4801 -2.077816E+01  0.000000E+00 -4.803578E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.5023828E+00
+
+       -1.313746E+07 -9.107834E+03 -3.303220E-03
+
+                                INCREMENT    27
+
+
+ displacements (vx,vy,vz) for set MN and time  0.5308594E+00
+
+      4801 -2.195593E+01  0.000000E+00 -5.021561E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.5308594E+00
+
+       -1.280620E+07 -1.032107E+04 -9.698716E-02
+
+                                INCREMENT    28
+
+
+ displacements (vx,vy,vz) for set MN and time  0.5593359E+00
+
+      4801 -2.313370E+01  0.000000E+00 -5.219045E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.5593359E+00
+
+       -1.250653E+07 -1.113399E+04 -5.017132E-02
+
+                                INCREMENT    29
+
+
+ displacements (vx,vy,vz) for set MN and time  0.5993359E+00
+
+      4801 -2.478807E+01  0.000000E+00 -5.471136E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.5993359E+00
+
+       -1.214623E+07 -1.176700E+04  7.656154E-02
+
+                                INCREMENT    30
+
+
+ displacements (vx,vy,vz) for set MN and time  0.6393359E+00
+
+      4801 -2.644244E+01  0.000000E+00 -5.702095E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.6393359E+00
+
+       -1.181099E+07 -1.165767E+04  6.755916E-02
+
+                                INCREMENT    31
+
+
+ displacements (vx,vy,vz) for set MN and time  0.6793359E+00
+
+      4801 -2.809681E+01  0.000000E+00 -5.916025E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.6793359E+00
+
+       -1.150791E+07 -1.101000E+04 -1.010102E-01
+
+                                INCREMENT    32
+
+
+ displacements (vx,vy,vz) for set MN and time  0.7193359E+00
+
+      4801 -2.975118E+01  0.000000E+00 -6.115611E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.7193359E+00
+
+       -1.122490E+07 -9.921011E+03  4.522180E-02
+
+                                INCREMENT    33
+
+
+ displacements (vx,vy,vz) for set MN and time  0.7593359E+00
+
+      4801 -3.140554E+01  0.000000E+00 -6.303319E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.7593359E+00
+
+       -1.096005E+07 -8.706413E+03  2.626737E-01
+
+                                INCREMENT    34
+
+
+ displacements (vx,vy,vz) for set MN and time  0.7993359E+00
+
+      4801 -3.305991E+01  0.000000E+00 -6.479734E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.7993359E+00
+
+       -1.070939E+07 -7.410807E+03  3.511066E-01
+
+                                INCREMENT    35
+
+
+ displacements (vx,vy,vz) for set MN and time  0.8393359E+00
+
+      4801 -3.471428E+01  0.000000E+00 -6.644155E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.8393359E+00
+
+       -1.047052E+07 -6.341386E+03  1.505817E-01
+
+                                INCREMENT    36
+
+
+ displacements (vx,vy,vz) for set MN and time  0.8793359E+00
+
+      4801 -3.636865E+01  0.000000E+00 -6.798496E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.8793359E+00
+
+       -1.023908E+07 -5.619506E+03 -2.663874E-02
+
+                                INCREMENT    37
+
+
+ displacements (vx,vy,vz) for set MN and time  0.9193359E+00
+
+      4801 -3.802302E+01  0.000000E+00 -6.946369E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.9193359E+00
+
+       -1.001201E+07 -5.018165E+03 -6.396400E-02
+
+                                INCREMENT    38
+
+
+ displacements (vx,vy,vz) for set MN and time  0.9593359E+00
+
+      4801 -3.967739E+01  0.000000E+00 -7.091255E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.9593359E+00
+
+       -9.785009E+06 -4.449817E+03 -2.762449E-02
+
+                                INCREMENT    39
+
+
+ displacements (vx,vy,vz) for set MN and time  0.9993359E+00
+
+      4801 -4.133176E+01  0.000000E+00 -7.242742E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.9993359E+00
+
+       -9.557578E+06 -3.688371E+03  4.088136E-02
+
+                                INCREMENT    40
+
+
+ displacements (vx,vy,vz) for set MN and time  0.1000000E+01
+
+      4801 -4.135922E+01  0.000000E+00 -7.239005E+01
+
+ total force (fx,fy,fz) for set END1 and time  0.1000000E+01
+
+       -9.404892E+06 -3.556108E+03  3.212437E-01

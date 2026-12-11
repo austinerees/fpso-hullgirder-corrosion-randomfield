@@ -1,0 +1,87 @@
+base 96 311s
+pureSpatial 72 554s
+rel base 10 sag 15.0 556s
+rel base 10 sag 20.0 557s
+rel base 10 sag 50.0 559s
+rel base 10 sag 100.0 560s
+rel base 10 hog 15.0 562s
+rel base 10 hog 20.0 564s
+rel base 10 hog 50.0 566s
+rel base 10 hog 100.0 568s
+rel base 15 sag 15.0 569s
+rel base 15 sag 20.0 571s
+rel base 15 sag 50.0 572s
+rel base 15 sag 100.0 575s
+rel base 15 hog 15.0 577s
+rel base 15 hog 20.0 578s
+rel base 15 hog 50.0 580s
+rel base 15 hog 100.0 582s
+rel base 20 sag 15.0 583s
+rel base 20 sag 20.0 585s
+rel base 20 sag 50.0 587s
+rel base 20 sag 100.0 590s
+rel base 20 hog 15.0 592s
+rel base 20 hog 20.0 599s
+rel base 20 hog 50.0 602s
+rel base 20 hog 100.0 606s
+rel base 25 sag 15.0 616s
+rel base 25 sag 20.0 626s
+rel base 25 sag 50.0 636s
+rel base 25 sag 100.0 646s
+rel base 25 hog 15.0 660s
+rel base 25 hog 20.0 671s
+rel base 25 hog 50.0 681s
+/home/claude/w/code/hgrf/reliability.py:60: RuntimeWarning: invalid value encountered in scalar multiply
+  return Xu * Xys * Mu - (Xsw * Msw + Xw * Xnl * Mw)
+rel base 25 hog 100.0 691s
+rel base 30 sag 15.0 693s
+rel base 30 sag 20.0 695s
+rel base 30 sag 50.0 696s
+rel base 30 sag 100.0 698s
+rel base 30 hog 15.0 699s
+rel base 30 hog 20.0 701s
+rel base 30 hog 50.0 703s
+rel base 30 hog 100.0 704s
+rel pureSpatial 10 sag 15.0 706s
+rel pureSpatial 10 sag 20.0 707s
+rel pureSpatial 10 sag 50.0 709s
+rel pureSpatial 10 sag 100.0 711s
+rel pureSpatial 10 hog 15.0 713s
+rel pureSpatial 10 hog 20.0 714s
+rel pureSpatial 10 hog 50.0 716s
+rel pureSpatial 10 hog 100.0 718s
+rel pureSpatial 15 sag 15.0 719s
+rel pureSpatial 15 sag 20.0 721s
+rel pureSpatial 15 sag 50.0 722s
+rel pureSpatial 15 sag 100.0 724s
+rel pureSpatial 15 hog 15.0 726s
+rel pureSpatial 15 hog 20.0 727s
+rel pureSpatial 15 hog 50.0 729s
+/home/claude/w/code/hgrf/reliability.py:60: RuntimeWarning: invalid value encountered in scalar subtract
+  return Xu * Xys * Mu - (Xsw * Msw + Xw * Xnl * Mw)
+rel pureSpatial 15 hog 100.0 734s
+rel pureSpatial 20 sag 15.0 736s
+rel pureSpatial 20 sag 20.0 738s
+rel pureSpatial 20 sag 50.0 741s
+rel pureSpatial 20 sag 100.0 743s
+rel pureSpatial 20 hog 15.0 745s
+rel pureSpatial 20 hog 20.0 750s
+rel pureSpatial 20 hog 50.0 755s
+rel pureSpatial 20 hog 100.0 757s
+rel pureSpatial 25 sag 15.0 759s
+rel pureSpatial 25 sag 20.0 764s
+rel pureSpatial 25 sag 50.0 765s
+rel pureSpatial 25 sag 100.0 767s
+rel pureSpatial 25 hog 15.0 771s
+rel pureSpatial 25 hog 20.0 773s
+rel pureSpatial 25 hog 50.0 775s
+rel pureSpatial 25 hog 100.0 777s
+rel pureSpatial 30 sag 15.0 779s
+rel pureSpatial 30 sag 20.0 781s
+rel pureSpatial 30 sag 50.0 782s
+rel pureSpatial 30 sag 100.0 784s
+rel pureSpatial 30 hog 15.0 785s
+rel pureSpatial 30 hog 20.0 787s
+rel pureSpatial 30 hog 50.0 788s
+rel pureSpatial 30 hog 100.0 790s
+done 790s

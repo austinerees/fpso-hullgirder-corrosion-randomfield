@@ -1,0 +1,12 @@
+P actions make_etude
+P version stable
+P mpi_nbcpu 1
+P ncpus 4
+P memory_limit 8192
+P time_limit 36000
+F comm pan_innerbot_d40.comm D 1
+F mail pan_innerbot_d40.mail D 20
+F mess pan_innerbot_d40.mess R 6
+F resu pan_innerbot_d40.resu R 8
+F libr pan_innerbot_d40_aster_table.txt R 38
+F rmed pan_innerbot_d40.rmed R 80

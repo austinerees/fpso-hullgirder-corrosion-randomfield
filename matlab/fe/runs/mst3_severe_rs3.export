@@ -1,0 +1,12 @@
+P actions make_etude
+P version stable
+P mpi_nbcpu 1
+P ncpus 4
+P memory_limit 8192
+P time_limit 36000
+F comm mst3_severe_rs3.comm D 1
+F mail mst3_severe_rs3.mail D 20
+F mess mst3_severe_rs3.mess R 6
+F resu mst3_severe_rs3.resu R 8
+F libr mst3_severe_rs3_aster_table.txt R 38
+F rmed mst3_severe_rs3.rmed R 80

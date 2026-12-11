@@ -1,0 +1,4838 @@
+
+************************************************************
+
+CalculiX Version 2.21, Copyright(C) 1998-2023 Guido Dhondt
+CalculiX comes with ABSOLUTELY NO WARRANTY. This is free
+software, and you are welcome to redistribute it under
+certain conditions, see gpl.htm
+
+************************************************************
+
+You are using an executable made on Sat Jul 29 10:52:01 CEST 2023
+
+  The numbers below are estimated upper bounds
+
+  number of:
+
+   nodes:       287183
+   elements:         4416
+   one-dimensional elements:            0
+   two-dimensional elements:         4416
+   integration points per element:            8
+   degrees of freedom per node:            3
+   layers per element:            1
+
+   distributed facial loads:            0
+   distributed volumetric loads:            0
+   concentrated loads:            0
+   single point constraints:       319052
+   multiple point constraints:       530253
+   terms in all multiple point constraints:      3392153
+   tie constraints:            0
+   dependent nodes tied by cyclic constraints:            0
+   dependent nodes in pre-tension constraints:            0
+
+   sets:            7
+   terms in all sets:        13629
+
+   materials:            1
+   constants per material and temperature:            2
+   temperature points per material:            1
+   plastic data points per material:            2
+
+   orientations:         4416
+   amplitudes:            2
+   data points in all amplitudes:            2
+   print requests:            2
+   transformations:            0
+   property cards:            0
+
+
+ STEP            1
+
+ *INFO reading *STEP: nonlinear geometric
+       effects are turned on
+
+ *WARNING reading *STATIC:
+          the minimum increment    9.9999999999999995E-008
+          is smaller then 1.e-6 times the 
+          step time;
+          the minimum increment is changed
+          to    9.9999999999999995E-007
+          which is the minimum of the initial
+          increment time and 1.e-6 times the step time
+
+ *INFO in gen3dnor: in node           33  opposite normals are defined
+ *INFO in gen3dnor: in node           39  opposite normals are defined
+ *INFO in gen3dnor: in node           45  opposite normals are defined
+ *INFO in gen3dnor: in node           80  opposite normals are defined
+ *INFO in gen3dnor: in node           80  opposite normals are defined
+ *INFO in gen3dnor: in node           86  opposite normals are defined
+ *INFO in gen3dnor: in node           86  opposite normals are defined
+ *INFO in gen3dnor: in node           92  opposite normals are defined
+ *INFO in gen3dnor: in node           92  opposite normals are defined
+ *INFO in gen3dnor: in node          127  opposite normals are defined
+ *INFO in gen3dnor: in node          127  opposite normals are defined
+ *INFO in gen3dnor: in node          133  opposite normals are defined
+ *INFO in gen3dnor: in node          133  opposite normals are defined
+ *INFO in gen3dnor: in node          139  opposite normals are defined
+ *INFO in gen3dnor: in node          139  opposite normals are defined
+ *INFO in gen3dnor: in node          174  opposite normals are defined
+ *INFO in gen3dnor: in node          174  opposite normals are defined
+ *INFO in gen3dnor: in node          180  opposite normals are defined
+ *INFO in gen3dnor: in node          180  opposite normals are defined
+ *INFO in gen3dnor: in node          186  opposite normals are defined
+ *INFO in gen3dnor: in node          186  opposite normals are defined
+ *INFO in gen3dnor: in node          221  opposite normals are defined
+ *INFO in gen3dnor: in node          221  opposite normals are defined
+ *INFO in gen3dnor: in node          227  opposite normals are defined
+ *INFO in gen3dnor: in node          227  opposite normals are defined
+ *INFO in gen3dnor: in node          233  opposite normals are defined
+ *INFO in gen3dnor: in node          233  opposite normals are defined
+ *INFO in gen3dnor: in node          268  opposite normals are defined
+ *INFO in gen3dnor: in node          268  opposite normals are defined
+ *INFO in gen3dnor: in node          274  opposite normals are defined
+ *INFO in gen3dnor: in node          274  opposite normals are defined
+ *INFO in gen3dnor: in node          280  opposite normals are defined
+ *INFO in gen3dnor: in node          280  opposite normals are defined
+ *INFO in gen3dnor: in node          315  opposite normals are defined
+ *INFO in gen3dnor: in node          315  opposite normals are defined
+ *INFO in gen3dnor: in node          321  opposite normals are defined
+ *INFO in gen3dnor: in node          321  opposite normals are defined
+ *INFO in gen3dnor: in node          327  opposite normals are defined
+ *INFO in gen3dnor: in node          327  opposite normals are defined
+ *INFO in gen3dnor: in node          362  opposite normals are defined
+ *INFO in gen3dnor: in node          362  opposite normals are defined
+ *INFO in gen3dnor: in node          368  opposite normals are defined
+ *INFO in gen3dnor: in node          368  opposite normals are defined
+ *INFO in gen3dnor: in node          374  opposite normals are defined
+ *INFO in gen3dnor: in node          374  opposite normals are defined
+ *INFO in gen3dnor: in node          409  opposite normals are defined
+ *INFO in gen3dnor: in node          409  opposite normals are defined
+ *INFO in gen3dnor: in node          415  opposite normals are defined
+ *INFO in gen3dnor: in node          415  opposite normals are defined
+ *INFO in gen3dnor: in node          421  opposite normals are defined
+ *INFO in gen3dnor: in node          421  opposite normals are defined
+ *INFO in gen3dnor: in node          456  opposite normals are defined
+ *INFO in gen3dnor: in node          456  opposite normals are defined
+ *INFO in gen3dnor: in node          462  opposite normals are defined
+ *INFO in gen3dnor: in node          462  opposite normals are defined
+ *INFO in gen3dnor: in node          468  opposite normals are defined
+ *INFO in gen3dnor: in node          468  opposite normals are defined
+ *INFO in gen3dnor: in node          503  opposite normals are defined
+ *INFO in gen3dnor: in node          503  opposite normals are defined
+ *INFO in gen3dnor: in node          509  opposite normals are defined
+ *INFO in gen3dnor: in node          509  opposite normals are defined
+ *INFO in gen3dnor: in node          515  opposite normals are defined
+ *INFO in gen3dnor: in node          515  opposite normals are defined
+ *INFO in gen3dnor: in node          550  opposite normals are defined
+ *INFO in gen3dnor: in node          550  opposite normals are defined
+ *INFO in gen3dnor: in node          556  opposite normals are defined
+ *INFO in gen3dnor: in node          556  opposite normals are defined
+ *INFO in gen3dnor: in node          562  opposite normals are defined
+ *INFO in gen3dnor: in node          562  opposite normals are defined
+ *INFO in gen3dnor: in node          597  opposite normals are defined
+ *INFO in gen3dnor: in node          597  opposite normals are defined
+ *INFO in gen3dnor: in node          603  opposite normals are defined
+ *INFO in gen3dnor: in node          603  opposite normals are defined
+ *INFO in gen3dnor: in node          609  opposite normals are defined
+ *INFO in gen3dnor: in node          609  opposite normals are defined
+ *INFO in gen3dnor: in node          644  opposite normals are defined
+ *INFO in gen3dnor: in node          644  opposite normals are defined
+ *INFO in gen3dnor: in node          650  opposite normals are defined
+ *INFO in gen3dnor: in node          650  opposite normals are defined
+ *INFO in gen3dnor: in node          656  opposite normals are defined
+ *INFO in gen3dnor: in node          656  opposite normals are defined
+ *INFO in gen3dnor: in node          691  opposite normals are defined
+ *INFO in gen3dnor: in node          691  opposite normals are defined
+ *INFO in gen3dnor: in node          697  opposite normals are defined
+ *INFO in gen3dnor: in node          697  opposite normals are defined
+ *INFO in gen3dnor: in node          703  opposite normals are defined
+ *INFO in gen3dnor: in node          703  opposite normals are defined
+ *INFO in gen3dnor: in node          738  opposite normals are defined
+ *INFO in gen3dnor: in node          738  opposite normals are defined
+ *INFO in gen3dnor: in node          744  opposite normals are defined
+ *INFO in gen3dnor: in node          744  opposite normals are defined
+ *INFO in gen3dnor: in node          750  opposite normals are defined
+ *INFO in gen3dnor: in node          750  opposite normals are defined
+ *INFO in gen3dnor: in node          785  opposite normals are defined
+ *INFO in gen3dnor: in node          785  opposite normals are defined
+ *INFO in gen3dnor: in node          791  opposite normals are defined
+ *INFO in gen3dnor: in node          791  opposite normals are defined
+ *INFO in gen3dnor: in node          797  opposite normals are defined
+ *INFO in gen3dnor: in node          797  opposite normals are defined
+ *INFO in gen3dnor: in node          832  opposite normals are defined
+ *INFO in gen3dnor: in node          832  opposite normals are defined
+ *INFO in gen3dnor: in node          838  opposite normals are defined
+ *INFO in gen3dnor: in node          838  opposite normals are defined
+ *INFO in gen3dnor: in node          844  opposite normals are defined
+ *INFO in gen3dnor: in node          844  opposite normals are defined
+ *INFO in gen3dnor: in node          879  opposite normals are defined
+ *INFO in gen3dnor: in node          879  opposite normals are defined
+ *INFO in gen3dnor: in node          885  opposite normals are defined
+ *INFO in gen3dnor: in node          885  opposite normals are defined
+ *INFO in gen3dnor: in node          891  opposite normals are defined
+ *INFO in gen3dnor: in node          891  opposite normals are defined
+ *INFO in gen3dnor: in node          926  opposite normals are defined
+ *INFO in gen3dnor: in node          926  opposite normals are defined
+ *INFO in gen3dnor: in node          932  opposite normals are defined
+ *INFO in gen3dnor: in node          932  opposite normals are defined
+ *INFO in gen3dnor: in node          938  opposite normals are defined
+ *INFO in gen3dnor: in node          938  opposite normals are defined
+ *INFO in gen3dnor: in node          973  opposite normals are defined
+ *INFO in gen3dnor: in node          973  opposite normals are defined
+ *INFO in gen3dnor: in node          979  opposite normals are defined
+ *INFO in gen3dnor: in node          979  opposite normals are defined
+ *INFO in gen3dnor: in node          985  opposite normals are defined
+ *INFO in gen3dnor: in node          985  opposite normals are defined
+ *INFO in gen3dnor: in node         1020  opposite normals are defined
+ *INFO in gen3dnor: in node         1020  opposite normals are defined
+ *INFO in gen3dnor: in node         1026  opposite normals are defined
+ *INFO in gen3dnor: in node         1026  opposite normals are defined
+ *INFO in gen3dnor: in node         1032  opposite normals are defined
+ *INFO in gen3dnor: in node         1032  opposite normals are defined
+ *INFO in gen3dnor: in node         1067  opposite normals are defined
+ *INFO in gen3dnor: in node         1067  opposite normals are defined
+ *INFO in gen3dnor: in node         1073  opposite normals are defined
+ *INFO in gen3dnor: in node         1073  opposite normals are defined
+ *INFO in gen3dnor: in node         1079  opposite normals are defined
+ *INFO in gen3dnor: in node         1079  opposite normals are defined
+ *INFO in gen3dnor: in node         1114  opposite normals are defined
+ *INFO in gen3dnor: in node         1114  opposite normals are defined
+ *INFO in gen3dnor: in node         1120  opposite normals are defined
+ *INFO in gen3dnor: in node         1120  opposite normals are defined
+ *INFO in gen3dnor: in node         1126  opposite normals are defined
+ *INFO in gen3dnor: in node         1126  opposite normals are defined
+ *INFO in gen3dnor: in node         1161  opposite normals are defined
+ *INFO in gen3dnor: in node         1161  opposite normals are defined
+ *INFO in gen3dnor: in node         1167  opposite normals are defined
+ *INFO in gen3dnor: in node         1167  opposite normals are defined
+ *INFO in gen3dnor: in node         1173  opposite normals are defined
+ *INFO in gen3dnor: in node         1173  opposite normals are defined
+ *INFO in gen3dnor: in node         1208  opposite normals are defined
+ *INFO in gen3dnor: in node         1208  opposite normals are defined
+ *INFO in gen3dnor: in node         1214  opposite normals are defined
+ *INFO in gen3dnor: in node         1214  opposite normals are defined
+ *INFO in gen3dnor: in node         1220  opposite normals are defined
+ *INFO in gen3dnor: in node         1220  opposite normals are defined
+ *INFO in gen3dnor: in node         1255  opposite normals are defined
+ *INFO in gen3dnor: in node         1255  opposite normals are defined
+ *INFO in gen3dnor: in node         1261  opposite normals are defined
+ *INFO in gen3dnor: in node         1261  opposite normals are defined
+ *INFO in gen3dnor: in node         1267  opposite normals are defined
+ *INFO in gen3dnor: in node         1267  opposite normals are defined
+ *INFO in gen3dnor: in node         1302  opposite normals are defined
+ *INFO in gen3dnor: in node         1302  opposite normals are defined
+ *INFO in gen3dnor: in node         1308  opposite normals are defined
+ *INFO in gen3dnor: in node         1308  opposite normals are defined
+ *INFO in gen3dnor: in node         1314  opposite normals are defined
+ *INFO in gen3dnor: in node         1314  opposite normals are defined
+ *INFO in gen3dnor: in node         1349  opposite normals are defined
+ *INFO in gen3dnor: in node         1349  opposite normals are defined
+ *INFO in gen3dnor: in node         1355  opposite normals are defined
+ *INFO in gen3dnor: in node         1355  opposite normals are defined
+ *INFO in gen3dnor: in node         1361  opposite normals are defined
+ *INFO in gen3dnor: in node         1361  opposite normals are defined
+ *INFO in gen3dnor: in node         1396  opposite normals are defined
+ *INFO in gen3dnor: in node         1396  opposite normals are defined
+ *INFO in gen3dnor: in node         1402  opposite normals are defined
+ *INFO in gen3dnor: in node         1402  opposite normals are defined
+ *INFO in gen3dnor: in node         1408  opposite normals are defined
+ *INFO in gen3dnor: in node         1408  opposite normals are defined
+ *INFO in gen3dnor: in node         1443  opposite normals are defined
+ *INFO in gen3dnor: in node         1443  opposite normals are defined
+ *INFO in gen3dnor: in node         1449  opposite normals are defined
+ *INFO in gen3dnor: in node         1449  opposite normals are defined
+ *INFO in gen3dnor: in node         1455  opposite normals are defined
+ *INFO in gen3dnor: in node         1455  opposite normals are defined
+ *INFO in gen3dnor: in node         1490  opposite normals are defined
+ *INFO in gen3dnor: in node         1490  opposite normals are defined
+ *INFO in gen3dnor: in node         1496  opposite normals are defined
+ *INFO in gen3dnor: in node         1496  opposite normals are defined
+ *INFO in gen3dnor: in node         1502  opposite normals are defined
+ *INFO in gen3dnor: in node         1502  opposite normals are defined
+ *INFO in gen3dnor: in node         1537  opposite normals are defined
+ *INFO in gen3dnor: in node         1537  opposite normals are defined
+ *INFO in gen3dnor: in node         1543  opposite normals are defined
+ *INFO in gen3dnor: in node         1543  opposite normals are defined
+ *INFO in gen3dnor: in node         1549  opposite normals are defined
+ *INFO in gen3dnor: in node         1549  opposite normals are defined
+ *INFO in gen3dnor: in node         1584  opposite normals are defined
+ *INFO in gen3dnor: in node         1584  opposite normals are defined
+ *INFO in gen3dnor: in node         1590  opposite normals are defined
+ *INFO in gen3dnor: in node         1590  opposite normals are defined
+ *INFO in gen3dnor: in node         1596  opposite normals are defined
+ *INFO in gen3dnor: in node         1596  opposite normals are defined
+ *INFO in gen3dnor: in node         1631  opposite normals are defined
+ *INFO in gen3dnor: in node         1631  opposite normals are defined
+ *INFO in gen3dnor: in node         1637  opposite normals are defined
+ *INFO in gen3dnor: in node         1637  opposite normals are defined
+ *INFO in gen3dnor: in node         1643  opposite normals are defined
+ *INFO in gen3dnor: in node         1643  opposite normals are defined
+ *INFO in gen3dnor: in node         1678  opposite normals are defined
+ *INFO in gen3dnor: in node         1678  opposite normals are defined
+ *INFO in gen3dnor: in node         1684  opposite normals are defined
+ *INFO in gen3dnor: in node         1684  opposite normals are defined
+ *INFO in gen3dnor: in node         1690  opposite normals are defined
+ *INFO in gen3dnor: in node         1690  opposite normals are defined
+ *INFO in gen3dnor: in node         1725  opposite normals are defined
+ *INFO in gen3dnor: in node         1725  opposite normals are defined
+ *INFO in gen3dnor: in node         1731  opposite normals are defined
+ *INFO in gen3dnor: in node         1731  opposite normals are defined
+ *INFO in gen3dnor: in node         1737  opposite normals are defined
+ *INFO in gen3dnor: in node         1737  opposite normals are defined
+ *INFO in gen3dnor: in node         1772  opposite normals are defined
+ *INFO in gen3dnor: in node         1772  opposite normals are defined
+ *INFO in gen3dnor: in node         1778  opposite normals are defined
+ *INFO in gen3dnor: in node         1778  opposite normals are defined
+ *INFO in gen3dnor: in node         1784  opposite normals are defined
+ *INFO in gen3dnor: in node         1784  opposite normals are defined
+ *INFO in gen3dnor: in node         1819  opposite normals are defined
+ *INFO in gen3dnor: in node         1819  opposite normals are defined
+ *INFO in gen3dnor: in node         1825  opposite normals are defined
+ *INFO in gen3dnor: in node         1825  opposite normals are defined
+ *INFO in gen3dnor: in node         1831  opposite normals are defined
+ *INFO in gen3dnor: in node         1831  opposite normals are defined
+ *INFO in gen3dnor: in node         1866  opposite normals are defined
+ *INFO in gen3dnor: in node         1866  opposite normals are defined
+ *INFO in gen3dnor: in node         1872  opposite normals are defined
+ *INFO in gen3dnor: in node         1872  opposite normals are defined
+ *INFO in gen3dnor: in node         1878  opposite normals are defined
+ *INFO in gen3dnor: in node         1878  opposite normals are defined
+ *INFO in gen3dnor: in node         1913  opposite normals are defined
+ *INFO in gen3dnor: in node         1913  opposite normals are defined
+ *INFO in gen3dnor: in node         1919  opposite normals are defined
+ *INFO in gen3dnor: in node         1919  opposite normals are defined
+ *INFO in gen3dnor: in node         1925  opposite normals are defined
+ *INFO in gen3dnor: in node         1925  opposite normals are defined
+ *INFO in gen3dnor: in node         1960  opposite normals are defined
+ *INFO in gen3dnor: in node         1960  opposite normals are defined
+ *INFO in gen3dnor: in node         1966  opposite normals are defined
+ *INFO in gen3dnor: in node         1966  opposite normals are defined
+ *INFO in gen3dnor: in node         1972  opposite normals are defined
+ *INFO in gen3dnor: in node         1972  opposite normals are defined
+ *INFO in gen3dnor: in node         2007  opposite normals are defined
+ *INFO in gen3dnor: in node         2007  opposite normals are defined
+ *INFO in gen3dnor: in node         2013  opposite normals are defined
+ *INFO in gen3dnor: in node         2013  opposite normals are defined
+ *INFO in gen3dnor: in node         2019  opposite normals are defined
+ *INFO in gen3dnor: in node         2019  opposite normals are defined
+ *INFO in gen3dnor: in node         2054  opposite normals are defined
+ *INFO in gen3dnor: in node         2054  opposite normals are defined
+ *INFO in gen3dnor: in node         2060  opposite normals are defined
+ *INFO in gen3dnor: in node         2060  opposite normals are defined
+ *INFO in gen3dnor: in node         2066  opposite normals are defined
+ *INFO in gen3dnor: in node         2066  opposite normals are defined
+ *INFO in gen3dnor: in node         2101  opposite normals are defined
+ *INFO in gen3dnor: in node         2101  opposite normals are defined
+ *INFO in gen3dnor: in node         2107  opposite normals are defined
+ *INFO in gen3dnor: in node         2107  opposite normals are defined
+ *INFO in gen3dnor: in node         2113  opposite normals are defined
+ *INFO in gen3dnor: in node         2113  opposite normals are defined
+ *INFO in gen3dnor: in node         2148  opposite normals are defined
+ *INFO in gen3dnor: in node         2148  opposite normals are defined
+ *INFO in gen3dnor: in node         2154  opposite normals are defined
+ *INFO in gen3dnor: in node         2154  opposite normals are defined
+ *INFO in gen3dnor: in node         2160  opposite normals are defined
+ *INFO in gen3dnor: in node         2160  opposite normals are defined
+ *INFO in gen3dnor: in node         2195  opposite normals are defined
+ *INFO in gen3dnor: in node         2195  opposite normals are defined
+ *INFO in gen3dnor: in node         2201  opposite normals are defined
+ *INFO in gen3dnor: in node         2201  opposite normals are defined
+ *INFO in gen3dnor: in node         2207  opposite normals are defined
+ *INFO in gen3dnor: in node         2207  opposite normals are defined
+ *INFO in gen3dnor: in node         2242  opposite normals are defined
+ *INFO in gen3dnor: in node         2242  opposite normals are defined
+ *INFO in gen3dnor: in node         2248  opposite normals are defined
+ *INFO in gen3dnor: in node         2248  opposite normals are defined
+ *INFO in gen3dnor: in node         2254  opposite normals are defined
+ *INFO in gen3dnor: in node         2254  opposite normals are defined
+ *INFO in gen3dnor: in node         2289  opposite normals are defined
+ *INFO in gen3dnor: in node         2289  opposite normals are defined
+ *INFO in gen3dnor: in node         2295  opposite normals are defined
+ *INFO in gen3dnor: in node         2295  opposite normals are defined
+ *INFO in gen3dnor: in node         2301  opposite normals are defined
+ *INFO in gen3dnor: in node         2301  opposite normals are defined
+ *INFO in gen3dnor: in node         2336  opposite normals are defined
+ *INFO in gen3dnor: in node         2336  opposite normals are defined
+ *INFO in gen3dnor: in node         2342  opposite normals are defined
+ *INFO in gen3dnor: in node         2342  opposite normals are defined
+ *INFO in gen3dnor: in node         2348  opposite normals are defined
+ *INFO in gen3dnor: in node         2348  opposite normals are defined
+ *INFO in gen3dnor: in node         2383  opposite normals are defined
+ *INFO in gen3dnor: in node         2383  opposite normals are defined
+ *INFO in gen3dnor: in node         2389  opposite normals are defined
+ *INFO in gen3dnor: in node         2389  opposite normals are defined
+ *INFO in gen3dnor: in node         2395  opposite normals are defined
+ *INFO in gen3dnor: in node         2395  opposite normals are defined
+ *INFO in gen3dnor: in node         2430  opposite normals are defined
+ *INFO in gen3dnor: in node         2430  opposite normals are defined
+ *INFO in gen3dnor: in node         2436  opposite normals are defined
+ *INFO in gen3dnor: in node         2436  opposite normals are defined
+ *INFO in gen3dnor: in node         2442  opposite normals are defined
+ *INFO in gen3dnor: in node         2442  opposite normals are defined
+ *INFO in gen3dnor: in node         2477  opposite normals are defined
+ *INFO in gen3dnor: in node         2477  opposite normals are defined
+ *INFO in gen3dnor: in node         2483  opposite normals are defined
+ *INFO in gen3dnor: in node         2483  opposite normals are defined
+ *INFO in gen3dnor: in node         2489  opposite normals are defined
+ *INFO in gen3dnor: in node         2489  opposite normals are defined
+ *INFO in gen3dnor: in node         2524  opposite normals are defined
+ *INFO in gen3dnor: in node         2524  opposite normals are defined
+ *INFO in gen3dnor: in node         2530  opposite normals are defined
+ *INFO in gen3dnor: in node         2530  opposite normals are defined
+ *INFO in gen3dnor: in node         2536  opposite normals are defined
+ *INFO in gen3dnor: in node         2536  opposite normals are defined
+ *INFO in gen3dnor: in node         2571  opposite normals are defined
+ *INFO in gen3dnor: in node         2571  opposite normals are defined
+ *INFO in gen3dnor: in node         2577  opposite normals are defined
+ *INFO in gen3dnor: in node         2577  opposite normals are defined
+ *INFO in gen3dnor: in node         2583  opposite normals are defined
+ *INFO in gen3dnor: in node         2583  opposite normals are defined
+ *INFO in gen3dnor: in node         2618  opposite normals are defined
+ *INFO in gen3dnor: in node         2618  opposite normals are defined
+ *INFO in gen3dnor: in node         2624  opposite normals are defined
+ *INFO in gen3dnor: in node         2624  opposite normals are defined
+ *INFO in gen3dnor: in node         2630  opposite normals are defined
+ *INFO in gen3dnor: in node         2630  opposite normals are defined
+ *INFO in gen3dnor: in node         2665  opposite normals are defined
+ *INFO in gen3dnor: in node         2665  opposite normals are defined
+ *INFO in gen3dnor: in node         2671  opposite normals are defined
+ *INFO in gen3dnor: in node         2671  opposite normals are defined
+ *INFO in gen3dnor: in node         2677  opposite normals are defined
+ *INFO in gen3dnor: in node         2677  opposite normals are defined
+ *INFO in gen3dnor: in node         2712  opposite normals are defined
+ *INFO in gen3dnor: in node         2712  opposite normals are defined
+ *INFO in gen3dnor: in node         2718  opposite normals are defined
+ *INFO in gen3dnor: in node         2718  opposite normals are defined
+ *INFO in gen3dnor: in node         2724  opposite normals are defined
+ *INFO in gen3dnor: in node         2724  opposite normals are defined
+ *INFO in gen3dnor: in node         2759  opposite normals are defined
+ *INFO in gen3dnor: in node         2759  opposite normals are defined
+ *INFO in gen3dnor: in node         2765  opposite normals are defined
+ *INFO in gen3dnor: in node         2765  opposite normals are defined
+ *INFO in gen3dnor: in node         2771  opposite normals are defined
+ *INFO in gen3dnor: in node         2771  opposite normals are defined
+ *INFO in gen3dnor: in node         2806  opposite normals are defined
+ *INFO in gen3dnor: in node         2806  opposite normals are defined
+ *INFO in gen3dnor: in node         2812  opposite normals are defined
+ *INFO in gen3dnor: in node         2812  opposite normals are defined
+ *INFO in gen3dnor: in node         2818  opposite normals are defined
+ *INFO in gen3dnor: in node         2818  opposite normals are defined
+ *INFO in gen3dnor: in node         2853  opposite normals are defined
+ *INFO in gen3dnor: in node         2853  opposite normals are defined
+ *INFO in gen3dnor: in node         2859  opposite normals are defined
+ *INFO in gen3dnor: in node         2859  opposite normals are defined
+ *INFO in gen3dnor: in node         2865  opposite normals are defined
+ *INFO in gen3dnor: in node         2865  opposite normals are defined
+ *INFO in gen3dnor: in node         2900  opposite normals are defined
+ *INFO in gen3dnor: in node         2900  opposite normals are defined
+ *INFO in gen3dnor: in node         2906  opposite normals are defined
+ *INFO in gen3dnor: in node         2906  opposite normals are defined
+ *INFO in gen3dnor: in node         2912  opposite normals are defined
+ *INFO in gen3dnor: in node         2912  opposite normals are defined
+ *INFO in gen3dnor: in node         2947  opposite normals are defined
+ *INFO in gen3dnor: in node         2947  opposite normals are defined
+ *INFO in gen3dnor: in node         2953  opposite normals are defined
+ *INFO in gen3dnor: in node         2953  opposite normals are defined
+ *INFO in gen3dnor: in node         2959  opposite normals are defined
+ *INFO in gen3dnor: in node         2959  opposite normals are defined
+ *INFO in gen3dnor: in node         2994  opposite normals are defined
+ *INFO in gen3dnor: in node         2994  opposite normals are defined
+ *INFO in gen3dnor: in node         3000  opposite normals are defined
+ *INFO in gen3dnor: in node         3000  opposite normals are defined
+ *INFO in gen3dnor: in node         3006  opposite normals are defined
+ *INFO in gen3dnor: in node         3006  opposite normals are defined
+ *INFO in gen3dnor: in node         3041  opposite normals are defined
+ *INFO in gen3dnor: in node         3041  opposite normals are defined
+ *INFO in gen3dnor: in node         3047  opposite normals are defined
+ *INFO in gen3dnor: in node         3047  opposite normals are defined
+ *INFO in gen3dnor: in node         3053  opposite normals are defined
+ *INFO in gen3dnor: in node         3053  opposite normals are defined
+ *INFO in gen3dnor: in node         3088  opposite normals are defined
+ *INFO in gen3dnor: in node         3088  opposite normals are defined
+ *INFO in gen3dnor: in node         3094  opposite normals are defined
+ *INFO in gen3dnor: in node         3094  opposite normals are defined
+ *INFO in gen3dnor: in node         3100  opposite normals are defined
+ *INFO in gen3dnor: in node         3100  opposite normals are defined
+ *INFO in gen3dnor: in node         3135  opposite normals are defined
+ *INFO in gen3dnor: in node         3135  opposite normals are defined
+ *INFO in gen3dnor: in node         3141  opposite normals are defined
+ *INFO in gen3dnor: in node         3141  opposite normals are defined
+ *INFO in gen3dnor: in node         3147  opposite normals are defined
+ *INFO in gen3dnor: in node         3147  opposite normals are defined
+ *INFO in gen3dnor: in node         3182  opposite normals are defined
+ *INFO in gen3dnor: in node         3182  opposite normals are defined
+ *INFO in gen3dnor: in node         3188  opposite normals are defined
+ *INFO in gen3dnor: in node         3188  opposite normals are defined
+ *INFO in gen3dnor: in node         3194  opposite normals are defined
+ *INFO in gen3dnor: in node         3194  opposite normals are defined
+ *INFO in gen3dnor: in node         3229  opposite normals are defined
+ *INFO in gen3dnor: in node         3229  opposite normals are defined
+ *INFO in gen3dnor: in node         3235  opposite normals are defined
+ *INFO in gen3dnor: in node         3235  opposite normals are defined
+ *INFO in gen3dnor: in node         3241  opposite normals are defined
+ *INFO in gen3dnor: in node         3241  opposite normals are defined
+ *INFO in gen3dnor: in node         3276  opposite normals are defined
+ *INFO in gen3dnor: in node         3276  opposite normals are defined
+ *INFO in gen3dnor: in node         3282  opposite normals are defined
+ *INFO in gen3dnor: in node         3282  opposite normals are defined
+ *INFO in gen3dnor: in node         3288  opposite normals are defined
+ *INFO in gen3dnor: in node         3288  opposite normals are defined
+ *INFO in gen3dnor: in node         3323  opposite normals are defined
+ *INFO in gen3dnor: in node         3323  opposite normals are defined
+ *INFO in gen3dnor: in node         3329  opposite normals are defined
+ *INFO in gen3dnor: in node         3329  opposite normals are defined
+ *INFO in gen3dnor: in node         3335  opposite normals are defined
+ *INFO in gen3dnor: in node         3335  opposite normals are defined
+ *INFO in gen3dnor: in node         3370  opposite normals are defined
+ *INFO in gen3dnor: in node         3370  opposite normals are defined
+ *INFO in gen3dnor: in node         3376  opposite normals are defined
+ *INFO in gen3dnor: in node         3376  opposite normals are defined
+ *INFO in gen3dnor: in node         3382  opposite normals are defined
+ *INFO in gen3dnor: in node         3382  opposite normals are defined
+ *INFO in gen3dnor: in node         3417  opposite normals are defined
+ *INFO in gen3dnor: in node         3417  opposite normals are defined
+ *INFO in gen3dnor: in node         3423  opposite normals are defined
+ *INFO in gen3dnor: in node         3423  opposite normals are defined
+ *INFO in gen3dnor: in node         3429  opposite normals are defined
+ *INFO in gen3dnor: in node         3429  opposite normals are defined
+ *INFO in gen3dnor: in node         3464  opposite normals are defined
+ *INFO in gen3dnor: in node         3464  opposite normals are defined
+ *INFO in gen3dnor: in node         3470  opposite normals are defined
+ *INFO in gen3dnor: in node         3470  opposite normals are defined
+ *INFO in gen3dnor: in node         3476  opposite normals are defined
+ *INFO in gen3dnor: in node         3476  opposite normals are defined
+ *INFO in gen3dnor: in node         3511  opposite normals are defined
+ *INFO in gen3dnor: in node         3511  opposite normals are defined
+ *INFO in gen3dnor: in node         3517  opposite normals are defined
+ *INFO in gen3dnor: in node         3517  opposite normals are defined
+ *INFO in gen3dnor: in node         3523  opposite normals are defined
+ *INFO in gen3dnor: in node         3523  opposite normals are defined
+ *INFO in gen3dnor: in node         3558  opposite normals are defined
+ *INFO in gen3dnor: in node         3558  opposite normals are defined
+ *INFO in gen3dnor: in node         3564  opposite normals are defined
+ *INFO in gen3dnor: in node         3564  opposite normals are defined
+ *INFO in gen3dnor: in node         3570  opposite normals are defined
+ *INFO in gen3dnor: in node         3570  opposite normals are defined
+ *INFO in gen3dnor: in node         3605  opposite normals are defined
+ *INFO in gen3dnor: in node         3605  opposite normals are defined
+ *INFO in gen3dnor: in node         3611  opposite normals are defined
+ *INFO in gen3dnor: in node         3611  opposite normals are defined
+ *INFO in gen3dnor: in node         3617  opposite normals are defined
+ *INFO in gen3dnor: in node         3617  opposite normals are defined
+ *INFO in gen3dnor: in node         3652  opposite normals are defined
+ *INFO in gen3dnor: in node         3652  opposite normals are defined
+ *INFO in gen3dnor: in node         3658  opposite normals are defined
+ *INFO in gen3dnor: in node         3658  opposite normals are defined
+ *INFO in gen3dnor: in node         3664  opposite normals are defined
+ *INFO in gen3dnor: in node         3664  opposite normals are defined
+ *INFO in gen3dnor: in node         3699  opposite normals are defined
+ *INFO in gen3dnor: in node         3699  opposite normals are defined
+ *INFO in gen3dnor: in node         3705  opposite normals are defined
+ *INFO in gen3dnor: in node         3705  opposite normals are defined
+ *INFO in gen3dnor: in node         3711  opposite normals are defined
+ *INFO in gen3dnor: in node         3711  opposite normals are defined
+ *INFO in gen3dnor: in node         3746  opposite normals are defined
+ *INFO in gen3dnor: in node         3746  opposite normals are defined
+ *INFO in gen3dnor: in node         3752  opposite normals are defined
+ *INFO in gen3dnor: in node         3752  opposite normals are defined
+ *INFO in gen3dnor: in node         3758  opposite normals are defined
+ *INFO in gen3dnor: in node         3758  opposite normals are defined
+ *INFO in gen3dnor: in node         3793  opposite normals are defined
+ *INFO in gen3dnor: in node         3793  opposite normals are defined
+ *INFO in gen3dnor: in node         3799  opposite normals are defined
+ *INFO in gen3dnor: in node         3799  opposite normals are defined
+ *INFO in gen3dnor: in node         3805  opposite normals are defined
+ *INFO in gen3dnor: in node         3805  opposite normals are defined
+ *INFO in gen3dnor: in node         3840  opposite normals are defined
+ *INFO in gen3dnor: in node         3840  opposite normals are defined
+ *INFO in gen3dnor: in node         3846  opposite normals are defined
+ *INFO in gen3dnor: in node         3846  opposite normals are defined
+ *INFO in gen3dnor: in node         3852  opposite normals are defined
+ *INFO in gen3dnor: in node         3852  opposite normals are defined
+ *INFO in gen3dnor: in node         3887  opposite normals are defined
+ *INFO in gen3dnor: in node         3887  opposite normals are defined
+ *INFO in gen3dnor: in node         3893  opposite normals are defined
+ *INFO in gen3dnor: in node         3893  opposite normals are defined
+ *INFO in gen3dnor: in node         3899  opposite normals are defined
+ *INFO in gen3dnor: in node         3899  opposite normals are defined
+ *INFO in gen3dnor: in node         3934  opposite normals are defined
+ *INFO in gen3dnor: in node         3934  opposite normals are defined
+ *INFO in gen3dnor: in node         3940  opposite normals are defined
+ *INFO in gen3dnor: in node         3940  opposite normals are defined
+ *INFO in gen3dnor: in node         3946  opposite normals are defined
+ *INFO in gen3dnor: in node         3946  opposite normals are defined
+ *INFO in gen3dnor: in node         3981  opposite normals are defined
+ *INFO in gen3dnor: in node         3981  opposite normals are defined
+ *INFO in gen3dnor: in node         3987  opposite normals are defined
+ *INFO in gen3dnor: in node         3987  opposite normals are defined
+ *INFO in gen3dnor: in node         3993  opposite normals are defined
+ *INFO in gen3dnor: in node         3993  opposite normals are defined
+ *INFO in gen3dnor: in node         4028  opposite normals are defined
+ *INFO in gen3dnor: in node         4028  opposite normals are defined
+ *INFO in gen3dnor: in node         4034  opposite normals are defined
+ *INFO in gen3dnor: in node         4034  opposite normals are defined
+ *INFO in gen3dnor: in node         4040  opposite normals are defined
+ *INFO in gen3dnor: in node         4040  opposite normals are defined
+ *INFO in gen3dnor: in node         4075  opposite normals are defined
+ *INFO in gen3dnor: in node         4075  opposite normals are defined
+ *INFO in gen3dnor: in node         4081  opposite normals are defined
+ *INFO in gen3dnor: in node         4081  opposite normals are defined
+ *INFO in gen3dnor: in node         4087  opposite normals are defined
+ *INFO in gen3dnor: in node         4087  opposite normals are defined
+ *INFO in gen3dnor: in node         4122  opposite normals are defined
+ *INFO in gen3dnor: in node         4122  opposite normals are defined
+ *INFO in gen3dnor: in node         4128  opposite normals are defined
+ *INFO in gen3dnor: in node         4128  opposite normals are defined
+ *INFO in gen3dnor: in node         4134  opposite normals are defined
+ *INFO in gen3dnor: in node         4134  opposite normals are defined
+ *INFO in gen3dnor: in node         4169  opposite normals are defined
+ *INFO in gen3dnor: in node         4169  opposite normals are defined
+ *INFO in gen3dnor: in node         4175  opposite normals are defined
+ *INFO in gen3dnor: in node         4175  opposite normals are defined
+ *INFO in gen3dnor: in node         4181  opposite normals are defined
+ *INFO in gen3dnor: in node         4181  opposite normals are defined
+ *INFO in gen3dnor: in node         4216  opposite normals are defined
+ *INFO in gen3dnor: in node         4216  opposite normals are defined
+ *INFO in gen3dnor: in node         4222  opposite normals are defined
+ *INFO in gen3dnor: in node         4222  opposite normals are defined
+ *INFO in gen3dnor: in node         4228  opposite normals are defined
+ *INFO in gen3dnor: in node         4228  opposite normals are defined
+ *INFO in gen3dnor: in node         4263  opposite normals are defined
+ *INFO in gen3dnor: in node         4263  opposite normals are defined
+ *INFO in gen3dnor: in node         4269  opposite normals are defined
+ *INFO in gen3dnor: in node         4269  opposite normals are defined
+ *INFO in gen3dnor: in node         4275  opposite normals are defined
+ *INFO in gen3dnor: in node         4275  opposite normals are defined
+ *INFO in gen3dnor: in node         4310  opposite normals are defined
+ *INFO in gen3dnor: in node         4310  opposite normals are defined
+ *INFO in gen3dnor: in node         4316  opposite normals are defined
+ *INFO in gen3dnor: in node         4316  opposite normals are defined
+ *INFO in gen3dnor: in node         4322  opposite normals are defined
+ *INFO in gen3dnor: in node         4322  opposite normals are defined
+ *INFO in gen3dnor: in node         4357  opposite normals are defined
+ *INFO in gen3dnor: in node         4357  opposite normals are defined
+ *INFO in gen3dnor: in node         4363  opposite normals are defined
+ *INFO in gen3dnor: in node         4363  opposite normals are defined
+ *INFO in gen3dnor: in node         4369  opposite normals are defined
+ *INFO in gen3dnor: in node         4369  opposite normals are defined
+ *INFO in gen3dnor: in node         4404  opposite normals are defined
+ *INFO in gen3dnor: in node         4404  opposite normals are defined
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ increment 1 attempt 1 
+ increment size= 4.000000e-02
+ sum of previous increments=0.000000e+00
+ actual step time=4.000000e-02
+ actual total time=4.000000e-02
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 9856.969091
+ time avg. forc= 9856.969091
+ largest residual force= 314491.307304 in node 10019 and dof 2
+ largest increment of disp= 1.663375e+00
+ largest correction to disp= 1.663375e+00 in node 4532 and dof 1
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 11194.591847
+ time avg. forc= 11194.591847
+ largest residual force= 149234.784709 in node 4845 and dof 1
+ largest increment of disp= 2.539301e+00
+ largest correction to disp= 2.539301e+00 in node 10 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 10406.894572
+ time avg. forc= 10406.894572
+ largest residual force= 2880.884338 in node 4807 and dof 1
+ largest increment of disp= 2.539301e+00
+ largest correction to disp= 3.097970e-01 in node 10 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 10405.053305
+ time avg. forc= 10405.053305
+ largest residual force= 95.994035 in node 25957 and dof 1
+ largest increment of disp= 2.539301e+00
+ largest correction to disp= 3.909386e-02 in node 10 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 10405.046699
+ time avg. forc= 10405.046699
+ largest residual force= 0.020600 in node 25995 and dof 1
+ largest increment of disp= 2.539301e+00
+ largest correction to disp= 2.044979e-04 in node 4522 and dof 3
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 2 attempt 1 
+ increment size= 4.000000e-02
+ sum of previous increments=4.000000e-02
+ actual step time=8.000000e-02
+ actual total time=8.000000e-02
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 12306.479547
+ time avg. forc= 11355.763123
+ largest residual force= 79724.458031 in node 29 and dof 2
+ largest increment of disp= 3.116542e+00
+ largest correction to disp= 1.356809e+00 in node 4531 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 11971.428663
+ time avg. forc= 11188.237681
+ largest residual force= 3445.970093 in node 4883 and dof 1
+ largest increment of disp= 3.116542e+00
+ largest correction to disp= 4.024313e-01 in node 20 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 11968.937657
+ time avg. forc= 11186.992178
+ largest residual force= 30.647539 in node 4883 and dof 1
+ largest increment of disp= 3.116542e+00
+ largest correction to disp= 2.433731e-02 in node 4532 and dof 3
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 3 attempt 1 
+ increment size= 4.000000e-02
+ sum of previous increments=8.000000e-02
+ actual step time=1.200000e-01
+ actual total time=1.200000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 13562.668100
+ time avg. forc= 11978.884152
+ largest residual force= 1585.233787 in node 4924 and dof 1
+ largest increment of disp= 1.674819e+00
+ largest correction to disp= 1.341687e-01 in node 28 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 13562.870613
+ time avg. forc= 11978.951656
+ largest residual force= 173.075694 in node 26074 and dof 1
+ largest increment of disp= 1.674819e+00
+ largest correction to disp= 1.889757e-02 in node 4547 and dof 2
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 13562.869052
+ time avg. forc= 11978.951136
+ largest residual force= 0.294812 in node 26074 and dof 1
+ largest increment of disp= 1.674819e+00
+ largest correction to disp= 6.877664e-04 in node 35 and dof 2
+
+ convergence; the increment size is increased to 6.000000e-02
+
+ the increment size exceeds the maximum allowed and is decreased to 4.000000e-02
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 4 attempt 1 
+ increment size= 4.000000e-02
+ sum of previous increments=1.200000e-01
+ actual step time=1.600000e-01
+ actual total time=1.600000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 15180.247584
+ time avg. forc= 12779.275248
+ largest residual force= 2670.970502 in node 4493 and dof 3
+ largest increment of disp= 1.678387e+00
+ largest correction to disp= 1.508985e-01 in node 28 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 15180.483967
+ time avg. forc= 12779.334344
+ largest residual force= 506.944844 in node 4924 and dof 1
+ largest increment of disp= 1.678387e+00
+ largest correction to disp= 3.327752e-02 in node 4547 and dof 2
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 15180.480811
+ time avg. forc= 12779.333555
+ largest residual force= 1.784389 in node 26074 and dof 1
+ largest increment of disp= 1.678387e+00
+ largest correction to disp= 1.742073e-03 in node 4547 and dof 2
+
+ convergence; the increment size is increased to 6.000000e-02
+
+ the increment size exceeds the maximum allowed and is decreased to 4.000000e-02
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 5 attempt 1 
+ increment size= 4.000000e-02
+ sum of previous increments=1.600000e-01
+ actual step time=2.000000e-01
+ actual total time=2.000000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 16940.862722
+ time avg. forc= 13611.639388
+ largest residual force= 4358.302534 in node 4493 and dof 3
+ largest increment of disp= 1.682651e+00
+ largest correction to disp= 1.478182e-01 in node 4540 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 16941.143322
+ time avg. forc= 13611.695508
+ largest residual force= 1699.878930 in node 4924 and dof 1
+ largest increment of disp= 1.682651e+00
+ largest correction to disp= 6.312421e-02 in node 35 and dof 2
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 16941.139322
+ time avg. forc= 13611.694708
+ largest residual force= 13.026844 in node 4924 and dof 1
+ largest increment of disp= 1.682651e+00
+ largest correction to disp= 4.864838e-03 in node 35 and dof 2
+
+ convergence; the increment size is increased to 6.000000e-02
+
+ the increment size exceeds the maximum allowed and is decreased to 4.000000e-02
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 6 attempt 1 
+ increment size= 4.000000e-02
+ sum of previous increments=2.000000e-01
+ actual step time=2.400000e-01
+ actual total time=2.400000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 18845.208752
+ time avg. forc= 14483.947049
+ largest residual force= 25486.288927 in node 5558 and dof 1
+ largest increment of disp= 1.691423e+00
+ largest correction to disp= 2.851641e-01 in node 217 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 18845.685068
+ time avg. forc= 14484.026435
+ largest residual force= 15189.384209 in node 26144 and dof 1
+ largest increment of disp= 1.691423e+00
+ largest correction to disp= 2.149099e-01 in node 4559 and dof 2
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 18845.635950
+ time avg. forc= 14484.018248
+ largest residual force= 229.647978 in node 26074 and dof 1
+ largest increment of disp= 1.691423e+00
+ largest correction to disp= 2.112752e-02 in node 4547 and dof 2
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 18845.634887
+ time avg. forc= 14484.018071
+ largest residual force= 0.398628 in node 26477 and dof 2
+ largest increment of disp= 1.691423e+00
+ largest correction to disp= 3.991162e-04 in node 4547 and dof 2
+
+ convergence; the increment size is increased to 6.000000e-02
+
+ the increment size exceeds the maximum allowed and is decreased to 4.000000e-02
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 7 attempt 1 
+ increment size= 4.000000e-02
+ sum of previous increments=2.400000e-01
+ actual step time=2.800000e-01
+ actual total time=2.800000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 23591.788046
+ time avg. forc= 15785.128068
+ largest residual force= 9531649.406616 in node 5482 and dof 1
+ largest increment of disp= 5.159169e+00
+ largest correction to disp= 5.159169e+00 in node 254 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 20806.014991
+ time avg. forc= 15387.160488
+ largest residual force= 159223.168326 in node 75 and dof 3
+ largest increment of disp= 5.159169e+00
+ largest correction to disp= 1.041639e+00 in node 1 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 91429.872920
+ time avg. forc= 25476.283050
+ largest residual force= 157676542.087369 in node 25358 and dof 1
+ largest increment of disp= 2.392912e+01
+ largest correction to disp= 2.392912e+01 in node 4288 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 27359.134025
+ time avg. forc= 16323.320350
+ largest residual force= 8414880.748294 in node 39302 and dof 3
+ largest increment of disp= 2.392912e+01
+ largest correction to disp= 8.966385e+00 in node 4352 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 176331.125326
+ time avg. forc= 37605.033393
+ largest residual force= 670863622.399866 in node 25995 and dof 1
+ largest increment of disp= 5.969685e+01
+ largest correction to disp= 5.969685e+01 in node 4476 and dof 3
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 37638633.691340
+ time avg. forc= 5389362.542824
+ largest residual force= 310339107628.839355 in node 4539 and dof 1
+ largest increment of disp= 2.263110e+02
+ largest correction to disp= 2.263110e+02 in node 4539 and dof 2
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 15884073923.948448
+ time avg. forc= 2269165832.579554
+ largest residual force= 126412305060577.859375 in node 5557 and dof 1
+ largest increment of disp= 1.302119e+03
+ largest correction to disp= 1.302119e+03 in node 352 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 12563769068564516.000000
+ time avg. forc= 1794824152664488.500000
+ largest residual force= 145779951019509497856.000000 in node 2862 and dof 2
+ largest increment of disp= 1.529328e+04
+ largest correction to disp= 1.529328e+04 in node 34789 and dof 3
+
+ divergence; the increment size is decreased to 1.000000e-02
+ the increment is reattempted
+
+ increment 7 attempt 2 
+ increment size= 1.000000e-02
+ sum of previous increments=2.400000e-01
+ actual step time=2.500000e-01
+ actual total time=2.500000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19333.839966
+ time avg. forc= 15176.849770
+ largest residual force= 80187.581339 in node 25320 and dof 1
+ largest increment of disp= 4.978090e-01
+ largest correction to disp= 4.978090e-01 in node 4343 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19333.113174
+ time avg. forc= 15176.745943
+ largest residual force= 6222.251682 in node 5745 and dof 1
+ largest increment of disp= 4.978090e-01
+ largest correction to disp= 1.384729e-01 in node 254 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19333.245262
+ time avg. forc= 15176.764813
+ largest residual force= 473.500949 in node 25095 and dof 1
+ largest increment of disp= 4.978090e-01
+ largest correction to disp= 3.790507e-02 in node 4296 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19333.247273
+ time avg. forc= 15176.765100
+ largest residual force= 0.963339 in node 26474 and dof 2
+ largest increment of disp= 4.978090e-01
+ largest correction to disp= 1.506885e-03 in node 189 and dof 3
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 8 attempt 1 
+ increment size= 1.000000e-02
+ sum of previous increments=2.500000e-01
+ actual step time=2.600000e-01
+ actual total time=2.600000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19892.689227
+ time avg. forc= 15766.255616
+ largest residual force= 518740.986129 in node 25282 and dof 1
+ largest increment of disp= 1.261509e+00
+ largest correction to disp= 1.261509e+00 in node 4296 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19862.151411
+ time avg. forc= 15762.438389
+ largest residual force= 260706.860155 in node 5707 and dof 1
+ largest increment of disp= 1.261509e+00
+ largest correction to disp= 1.061991e+00
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 21582.124064
+ time avg. forc= 15977.434971
+ largest residual force= 12260737.441189 in node 49 and dof 3
+ largest increment of disp= 8.876406e+00
+ largest correction to disp= 8.876406e+00
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19838.277828
+ time avg. forc= 15759.454191
+ largest residual force= 991973.601287 in node 4807 and dof 1
+ largest increment of disp= 8.876406e+00
+ largest correction to disp= 2.456800e+00 in node 2 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 20535.034080
+ time avg. forc= 15846.548722
+ largest residual force= 3199945.293085 in node 5745 and dof 1
+ largest increment of disp= 8.876406e+00
+ largest correction to disp= 3.227145e+00 in node 207 and dof 3
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19822.013007
+ time avg. forc= 15757.421088
+ largest residual force= 29584.225579 in node 49 and dof 3
+ largest increment of disp= 8.876406e+00
+ largest correction to disp= 4.660751e-01
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 22895.092291
+ time avg. forc= 16141.555999
+ largest residual force= 10402625.685277 in node 25095 and dof 1
+ largest increment of disp= 8.876406e+00
+ largest correction to disp= 5.928288e+00 in node 4288 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19833.183069
+ time avg. forc= 15758.817346
+ largest residual force= 99483.741785 in node 26182 and dof 1
+ largest increment of disp= 8.876406e+00
+ largest correction to disp= 1.092318e+00 in node 4522 and dof 3
+
+ divergence; the increment size is decreased to 2.500000e-03
+ the increment is reattempted
+
+ increment 8 attempt 2 
+ increment size= 2.500000e-03
+ sum of previous increments=2.500000e-01
+ actual step time=2.525000e-01
+ actual total time=2.525000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19455.887615
+ time avg. forc= 15711.655414
+ largest residual force= 26568.150866 in node 5520 and dof 1
+ largest increment of disp= 2.846478e-01
+ largest correction to disp= 2.846478e-01 in node 254 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19455.967833
+ time avg. forc= 15711.665442
+ largest residual force= 1103.658425 in node 25095 and dof 1
+ largest increment of disp= 2.846478e-01
+ largest correction to disp= 6.095838e-02 in node 4296 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19455.997825
+ time avg. forc= 15711.669191
+ largest residual force= 18.952361 in node 5745 and dof 1
+ largest increment of disp= 2.846478e-01
+ largest correction to disp= 7.886115e-03 in node 254 and dof 3
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 9 attempt 1 
+ increment size= 2.500000e-03
+ sum of previous increments=2.525000e-01
+ actual step time=2.550000e-01
+ actual total time=2.550000e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19580.123111
+ time avg. forc= 16141.497404
+ largest residual force= 20042.750251 in node 5707 and dof 1
+ largest increment of disp= 5.689131e-01
+ largest correction to disp= 2.549614e-01 in node 254 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19595.368637
+ time avg. forc= 16143.191351
+ largest residual force= 179503.163100 in node 25057 and dof 1
+ largest increment of disp= 7.310777e-01
+ largest correction to disp= 7.310777e-01 in node 4279 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19752.308047
+ time avg. forc= 16160.629064
+ largest residual force= 1189240.306736 in node 49 and dof 3
+ largest increment of disp= 2.508798e+00
+ largest correction to disp= 2.508798e+00
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19802.261522
+ time avg. forc= 16166.179450
+ largest residual force= 1464397.505553 in node 4467 and dof 3
+ largest increment of disp= 4.053615e+00
+ largest correction to disp= 4.053615e+00 in node 4513 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 65749.266223
+ time avg. forc= 21271.402194
+ largest residual force= 75615174.158890 in node 4658 and dof 1
+ largest increment of disp= 4.107237e+01
+ largest correction to disp= 4.107237e+01 in node 20 and dof 3
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 167324.402286
+ time avg. forc= 32557.528423
+ largest residual force= 583471659.460675 in node 66 and dof 3
+ largest increment of disp= 4.374964e+01
+ largest correction to disp= 4.374964e+01 in node 20 and dof 2
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 519625.797080
+ time avg. forc= 71702.127845
+ largest residual force= 1783232394.199761 in node 4845 and dof 1
+ largest increment of disp= 6.462261e+01
+ largest correction to disp= 6.462261e+01 in node 1 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 2708198917328772.000000
+ time avg. forc= 300910990828273.937500
+ largest residual force= 40964545681071874048.000000 in node 5558 and dof 1
+ largest increment of disp= 1.695801e+04
+ largest correction to disp= 1.695801e+04 in node 257 and dof 3
+
+ divergence; the increment size is decreased to 6.250000e-04
+ the increment is reattempted
+
+ increment 9 attempt 2 
+ increment size= 6.250000e-04
+ sum of previous increments=2.525000e-01
+ actual step time=2.531250e-01
+ actual total time=2.531250e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19486.918826
+ time avg. forc= 16131.141372
+ largest residual force= 1449.029485 in node 25095 and dof 1
+ largest increment of disp= 1.422283e-01
+ largest correction to disp= 6.846163e-02 in node 4296 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19486.962347
+ time avg. forc= 16131.146208
+ largest residual force= 56.101940 in node 5707 and dof 1
+ largest increment of disp= 1.422283e-01
+ largest correction to disp= 1.342298e-02 in node 254 and dof 3
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 10 attempt 1 
+ increment size= 6.250000e-04
+ sum of previous increments=2.531250e-01
+ actual step time=2.537500e-01
+ actual total time=2.537500e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19518.078060
+ time avg. forc= 16469.839393
+ largest residual force= 698.774108 in node 5707 and dof 1
+ largest increment of disp= 2.230249e-01
+ largest correction to disp= 4.693517e-02 in node 4279 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19518.126051
+ time avg. forc= 16469.844192
+ largest residual force= 79.641496 in node 5707 and dof 1
+ largest increment of disp= 2.230249e-01
+ largest correction to disp= 1.545278e-02 in node 254 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19518.124283
+ time avg. forc= 16469.844016
+ largest residual force= 0.483896 in node 4657 and dof 1
+ largest increment of disp= 2.230249e-01
+ largest correction to disp= 3.201218e-04 in node 4279 and dof 3
+
+ convergence; the increment size is increased to 9.375000e-04
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 11 attempt 1 
+ increment size= 9.375000e-04
+ sum of previous increments=2.537500e-01
+ actual step time=2.546875e-01
+ actual total time=2.546875e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19566.320815
+ time avg. forc= 16751.341906
+ largest residual force= 13795.214360 in node 49 and dof 3
+ largest increment of disp= 4.245682e-01
+ largest correction to disp= 2.479201e-01
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19614.844615
+ time avg. forc= 16755.753161
+ largest residual force= 434739.283649 in node 25057 and dof 1
+ largest increment of disp= 1.279352e+00
+ largest correction to disp= 1.279352e+00 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19562.020406
+ time avg. forc= 16750.950960
+ largest residual force= 13584.998579 in node 4467 and dof 3
+ largest increment of disp= 1.279352e+00
+ largest correction to disp= 3.501503e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19575.582814
+ time avg. forc= 16752.183906
+ largest residual force= 191185.411641 in node 25282 and dof 1
+ largest increment of disp= 1.279352e+00
+ largest correction to disp= 7.519060e-01 in node 4325 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19565.315675
+ time avg. forc= 16751.250530
+ largest residual force= 4312.483009 in node 4467 and dof 3
+ largest increment of disp= 1.279352e+00
+ largest correction to disp= 1.593477e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19590.853421
+ time avg. forc= 16753.572143
+ largest residual force= 251411.021727 in node 5707 and dof 1
+ largest increment of disp= 1.279352e+00
+ largest correction to disp= 8.825463e-01 in node 237 and dof 3
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 20137.881122
+ time avg. forc= 16803.301934
+ largest residual force= 3623096.620878 in node 4467 and dof 3
+ largest increment of disp= 4.614523e+00
+ largest correction to disp= 4.614523e+00 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19642.977767
+ time avg. forc= 16758.310720
+ largest residual force= 740865.719780 in node 25957 and dof 1
+ largest increment of disp= 4.614523e+00
+ largest correction to disp= 2.903541e+00 in node 2 and dof 3
+
+ divergence; the increment size is decreased to 2.343750e-04
+ the increment is reattempted
+
+ increment 11 attempt 2 
+ increment size= 2.343750e-04
+ sum of previous increments=2.537500e-01
+ actual step time=2.539844e-01
+ actual total time=2.539844e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19529.978466
+ time avg. forc= 16748.038056
+ largest residual force= 367.241979 in node 25057 and dof 1
+ largest increment of disp= 1.061420e-01
+ largest correction to disp= 3.406298e-02 in node 4279 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19530.005518
+ time avg. forc= 16748.040516
+ largest residual force= 17.507421 in node 5707 and dof 1
+ largest increment of disp= 1.061420e-01
+ largest correction to disp= 7.394811e-03 in node 237 and dof 3
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 12 attempt 1 
+ increment size= 2.343750e-04
+ sum of previous increments=2.539844e-01
+ actual step time=2.542187e-01
+ actual total time=2.542187e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19542.322658
+ time avg. forc= 16980.897361
+ largest residual force= 1151.351722 in node 5707 and dof 1
+ largest increment of disp= 1.448553e-01
+ largest correction to disp= 6.400682e-02
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19542.496885
+ time avg. forc= 16980.911880
+ largest residual force= 531.674985 in node 25057 and dof 1
+ largest increment of disp= 1.448553e-01
+ largest correction to disp= 4.083123e-02 in node 4279 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19542.540514
+ time avg. forc= 16980.915516
+ largest residual force= 42.077556 in node 5707 and dof 1
+ largest increment of disp= 1.448553e-01
+ largest correction to disp= 1.197864e-02
+
+ convergence; the increment size is increased to 3.515625e-04
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 13 attempt 1 
+ increment size= 3.515625e-04
+ sum of previous increments=2.542187e-01
+ actual step time=2.545703e-01
+ actual total time=2.545703e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 32561.046388
+ time avg. forc= 18179.387121
+ largest residual force= 38602516.560712 in node 25057 and dof 1
+ largest increment of disp= 1.388040e+01
+ largest correction to disp= 1.388040e+01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 20538.172653
+ time avg. forc= 17254.550680
+ largest residual force= 7406606.891199 in node 4467 and dof 3
+ largest increment of disp= 1.388040e+01
+ largest correction to disp= 4.689005e+00 in node 4325 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 24211.752764
+ time avg. forc= 17537.133765
+ largest residual force= 20198519.908543 in node 25957 and dof 1
+ largest increment of disp= 1.510815e+01
+ largest correction to disp= 1.510815e+01 in node 4467 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 22367.795379
+ time avg. forc= 17395.290890
+ largest residual force= 13382685.959551 in node 4467 and dof 3
+ largest increment of disp= 1.510815e+01
+ largest correction to disp= 6.637608e+00 in node 4513 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 262798.985228
+ time avg. forc= 35889.997801
+ largest residual force= 658758347.694592 in node 96 and dof 3
+ largest increment of disp= 8.078902e+01
+ largest correction to disp= 8.078902e+01 in node 1 and dof 3
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 17503554.141003
+ time avg. forc= 1362101.932861
+ largest residual force= 87299282792.438477 in node 26396 and dof 1
+ largest increment of disp= 1.252125e+02
+ largest correction to disp= 1.252125e+02 in node 39091 and dof 2
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 706689567796.440430
+ time avg. forc= 54360751659.032822
+ largest residual force= 13849064242679568.000000 in node 5482 and dof 1
+ largest increment of disp= 4.373295e+03
+ largest correction to disp= 4.373295e+03 in node 404 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 135681854888096816.000000
+ time avg. forc= 10437065760638508.000000
+ largest residual force= 594808417646054080512.000000 in node 37451 and dof 2
+ largest increment of disp= 2.330530e+04
+ largest correction to disp= 2.330530e+04 in node 3842 and dof 1
+
+ divergence; the increment size is decreased to 8.789062e-05
+ the increment is reattempted
+
+ increment 13 attempt 2 
+ increment size= 8.789062e-05
+ sum of previous increments=2.542187e-01
+ actual step time=2.543066e-01
+ actual total time=2.543066e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19552.078247
+ time avg. forc= 17178.697264
+ largest residual force= 78170.272983 in node 25057 and dof 1
+ largest increment of disp= 5.286845e-01
+ largest correction to disp= 5.286845e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19554.660669
+ time avg. forc= 17178.895912
+ largest residual force= 139634.484430 in node 4467 and dof 3
+ largest increment of disp= 8.105235e-01
+ largest correction to disp= 8.105235e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19546.607286
+ time avg. forc= 17178.276421
+ largest residual force= 1200.382873 in node 25957 and dof 1
+ largest increment of disp= 8.105235e-01
+ largest correction to disp= 1.282035e-01 in node 4513 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19547.354418
+ time avg. forc= 17178.333893
+ largest residual force= 8100.209799 in node 5707 and dof 1
+ largest increment of disp= 8.105235e-01
+ largest correction to disp= 1.635324e-01
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19615.807721
+ time avg. forc= 17183.599531
+ largest residual force= 489802.688054 in node 5707 and dof 1
+ largest increment of disp= 1.313087e+00
+ largest correction to disp= 1.313087e+00
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19694.071254
+ time avg. forc= 17189.619803
+ largest residual force= 1529159.153746 in node 4467 and dof 3
+ largest increment of disp= 3.402247e+00
+ largest correction to disp= 3.402247e+00 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 25445509.016171
+ time avg. forc= 1973021.538643
+ largest residual force= 38094609373.558243 in node 4532 and dof 1
+ largest increment of disp= 6.090575e+02
+ largest correction to disp= 6.090575e+02 in node 4532 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 25116692477.807571
+ time avg. forc= 1932068942.214905
+ largest residual force= 188311814370662.750000 in node 26032 and dof 3
+ largest increment of disp= 7.475224e+02
+ largest correction to disp= 7.475224e+02 in node 141 and dof 2
+
+ divergence; the increment size is decreased to 2.197266e-05
+ the increment is reattempted
+
+ increment 13 attempt 3 
+ increment size= 2.197266e-05
+ sum of previous increments=2.542187e-01
+ actual step time=2.542407e-01
+ actual total time=2.542407e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.953066
+ time avg. forc= 17178.072250
+ largest residual force= 957.356382 in node 5707 and dof 1
+ largest increment of disp= 5.685980e-02
+ largest correction to disp= 5.685980e-02
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19556.468699
+ time avg. forc= 17179.034991
+ largest residual force= 157203.383117 in node 25057 and dof 1
+ largest increment of disp= 7.326586e-01
+ largest correction to disp= 7.326586e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19711.003707
+ time avg. forc= 17190.922300
+ largest residual force= 1224004.573399 in node 4467 and dof 3
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 2.539832e+00 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19539.893935
+ time avg. forc= 17177.760009
+ largest residual force= 47254.152673 in node 26182 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 6.283773e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19544.431388
+ time avg. forc= 17178.109044
+ largest residual force= 98360.618684 in node 25282 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 5.888663e-01 in node 4325 and dof 3
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19541.908726
+ time avg. forc= 17177.914993
+ largest residual force= 11652.561234 in node 25057 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 2.110281e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19542.926218
+ time avg. forc= 17177.993262
+ largest residual force= 15010.680986 in node 25057 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 2.154250e-01 in node 4325 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.369264
+ time avg. forc= 17178.027342
+ largest residual force= 2955.839621 in node 25057 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 1.009043e-01 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 9
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.687255
+ time avg. forc= 17178.051803
+ largest residual force= 1440.171684 in node 25057 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 6.797334e-02 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 10
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.925542
+ time avg. forc= 17178.070133
+ largest residual force= 1057.010681 in node 5707 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 5.873411e-02
+
+ estimated number of iterations till convergence = 19
+ no convergence
+
+ iteration 11
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19544.832449
+ time avg. forc= 17178.139895
+ largest residual force= 13926.022121 in node 5707 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 2.181192e-01
+
+ estimated number of iterations till convergence = 10
+ no convergence
+
+ iteration 12
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19544.153260
+ time avg. forc= 17178.087650
+ largest residual force= 7735.062791 in node 5707 and dof 1
+ largest increment of disp= 2.539832e+00
+ largest correction to disp= 1.694213e-01
+
+ divergence; the increment size is decreased to 5.493164e-06
+ the increment is reattempted
+
+ increment 13 attempt 4 
+ increment size= 5.493164e-06
+ sum of previous increments=2.542187e-01
+ actual step time=2.542242e-01
+ actual total time=2.542242e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19542.902066
+ time avg. forc= 17177.991404
+ largest residual force= 128.957511 in node 26257 and dof 1
+ largest increment of disp= 1.775294e-02
+ largest correction to disp= 1.775294e-02 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19542.915827
+ time avg. forc= 17177.992463
+ largest residual force= 5.244446 in node 5707 and dof 1
+ largest increment of disp= 1.775294e-02
+ largest correction to disp= 4.340378e-03
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 14 attempt 1 
+ increment size= 5.493164e-06
+ sum of previous increments=2.542242e-01
+ actual step time=2.542297e-01
+ actual total time=2.542297e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.344520
+ time avg. forc= 17346.946181
+ largest residual force= 38.594236 in node 26513 and dof 2
+ largest increment of disp= 2.772746e-02
+ largest correction to disp= 9.817452e-03
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.364491
+ time avg. forc= 17346.947608
+ largest residual force= 7.950661 in node 25057 and dof 1
+ largest increment of disp= 2.772746e-02
+ largest correction to disp= 5.384278e-03 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.378451
+ time avg. forc= 17346.948605
+ largest residual force= 3.379435 in node 5707 and dof 1
+ largest increment of disp= 2.772746e-02
+ largest correction to disp= 3.573175e-03
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.392823
+ time avg. forc= 17346.949631
+ largest residual force= 3.489704 in node 25057 and dof 1
+ largest increment of disp= 2.772746e-02
+ largest correction to disp= 3.632086e-03 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.514546
+ time avg. forc= 17346.958326
+ largest residual force= 279.076550 in node 5707 and dof 1
+ largest increment of disp= 3.099635e-02
+ largest correction to disp= 3.099635e-02
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.441397
+ time avg. forc= 17346.953101
+ largest residual force= 106.703777 in node 5707 and dof 1
+ largest increment of disp= 3.099635e-02
+ largest correction to disp= 1.895046e-02
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.401694
+ time avg. forc= 17346.950265
+ largest residual force= 30.649147 in node 5707 and dof 1
+ largest increment of disp= 3.099635e-02
+ largest correction to disp= 9.970165e-03
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.344148
+ time avg. forc= 17346.946154
+ largest residual force= 63.847646 in node 25057 and dof 1
+ largest increment of disp= 3.099635e-02
+ largest correction to disp= 1.452621e-02 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 9
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.364500
+ time avg. forc= 17346.947608
+ largest residual force= 7.422119 in node 25057 and dof 1
+ largest increment of disp= 3.099635e-02
+ largest correction to disp= 5.253976e-03 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 10
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.378481
+ time avg. forc= 17346.948607
+ largest residual force= 3.378212 in node 25057 and dof 1
+ largest increment of disp= 3.099635e-02
+ largest correction to disp= 3.572036e-03 in node 4514 and dof 3
+
+ estimated number of iterations till convergence = 6
+ no convergence
+
+ iteration 11
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.392868
+ time avg. forc= 17346.949634
+ largest residual force= 3.496903 in node 5707 and dof 1
+ largest increment of disp= 3.099635e-02
+ largest correction to disp= 3.635644e-03
+
+ estimated number of iterations till convergence = 104
+ too slow convergence; the increment size is decreased to 2.746582e-06
+ the increment is reattempted
+
+ increment 14 attempt 2 
+ increment size= 2.746582e-06
+ sum of previous increments=2.542242e-01
+ actual step time=2.542270e-01
+ actual total time=2.542270e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.115840
+ time avg. forc= 17346.929847
+ largest residual force= 11.625765 in node 39623 and dof 2
+ largest increment of disp= 1.386373e-02
+ largest correction to disp= 1.659806e-03
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.114649
+ time avg. forc= 17346.929762
+ largest residual force= 0.082668 in node 26651 and dof 2
+ largest increment of disp= 1.386373e-02
+ largest correction to disp= 7.180132e-05 in node 237 and dof 3
+
+ convergence
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ increment 15 attempt 1 
+ increment size= 2.746582e-06
+ sum of previous increments=2.542270e-01
+ actual step time=2.542297e-01
+ actual total time=2.542297e-01
+
+ iteration 1
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.353098
+ time avg. forc= 17493.357984
+ largest residual force= 22.880360 in node 25057 and dof 1
+ largest increment of disp= 1.525096e-02
+ largest correction to disp= 9.060992e-03 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 2
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.377569
+ time avg. forc= 17493.359615
+ largest residual force= 10.635521 in node 5707 and dof 1
+ largest increment of disp= 1.525096e-02
+ largest correction to disp= 6.185420e-03
+
+ no convergence
+
+ iteration 3
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.407695
+ time avg. forc= 17493.361624
+ largest residual force= 16.082832 in node 25057 and dof 1
+ largest increment of disp= 1.525096e-02
+ largest correction to disp= 7.575090e-03 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 4
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.346252
+ time avg. forc= 17493.357528
+ largest residual force= 72.850314 in node 25057 and dof 1
+ largest increment of disp= 1.557406e-02
+ largest correction to disp= 1.557406e-02 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 5
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.371726
+ time avg. forc= 17493.359226
+ largest residual force= 11.624898 in node 25057 and dof 1
+ largest increment of disp= 1.557406e-02
+ largest correction to disp= 6.519310e-03 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 6
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.397105
+ time avg. forc= 17493.360918
+ largest residual force= 11.417325 in node 5707 and dof 1
+ largest increment of disp= 1.557406e-02
+ largest correction to disp= 6.409098e-03
+
+ no convergence
+
+ iteration 7
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.038338
+ time avg. forc= 17493.337000
+ largest residual force= 2489.734818 in node 25057 and dof 1
+ largest increment of disp= 9.186983e-02
+ largest correction to disp= 9.186983e-02 in node 4514 and dof 3
+
+ no convergence
+
+ iteration 8
+
+ Decascading the MPC's
+
+ *INFO in cascade: linear MPCs and
+       nonlinear MPCs depend on each other
+       common node: 4518 in direction 1
+
+ Determining the structure of the matrix:
+
+ Using up to 1 cpu(s) for setting up the structure of the matrix.
+ number of equations
+ 67073
+ number of nonzero lower triangular matrix elements
+ 1862065
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ Using up to 1 cpu(s) for the symmetric stiffness/mass contributions.
+
+ Factoring the system of equations using the symmetric spooles solver
+ Using up to 1 cpu(s) for spooles.
+
+ Using up to 1 cpu(s) for the stress calculation.
+
+ average force= 19543.193115
+ time avg. forc= 17493.347319
+ largest residual force= 512.414509 in node 25057 and dof 1
+ largest increment of disp= 9.186983e-02
+ largest correction to disp= 4.211618e-02 in node 4514 and dof 3
+
+ *INFO in gen3dnor: in node         4410  opposite normals are defined
+ *INFO in gen3dnor: in node         4410  opposite normals are defined
+ *INFO in gen3dnor: in node         4416  opposite normals are defined
+ *INFO in gen3dnor: in node         4416  opposite normals are defined
+ *INFO in gen3dnor: in node         4451  opposite normals are defined
+ *INFO in gen3dnor: in node         4451  opposite normals are defined
+ *INFO in gen3dnor: in node         4457  opposite normals are defined
+ *INFO in gen3dnor: in node         4457  opposite normals are defined
+ *INFO in gen3dnor: in node         4463  opposite normals are defined
+ *INFO in gen3dnor: in node         4463  opposite normals are defined
+ *INFO in gen3dnor: in node         4498  opposite normals are defined
+ *INFO in gen3dnor: in node         4498  opposite normals are defined
+ *INFO in gen3dnor: in node         4504  opposite normals are defined
+ *INFO in gen3dnor: in node         4504  opposite normals are defined
+ *INFO in gen3dnor: in node         4510  opposite normals are defined
+ *INFO in gen3dnor: in node         4510  opposite normals are defined
+ *INFO in gen3dnor: in node         4545  opposite normals are defined
+ *INFO in gen3dnor: in node         4551  opposite normals are defined
+ *INFO in gen3dnor: in node         4557  opposite normals are defined
+ Static analysis was selected
+
+ Nonlinear material laws are taken into account
+
+ Newton-Raphson iterative procedure is active
+
+ Nonlinear geometric effects are taken into account
+
+ divergence; the increment size is decreased to 6.866455e-07
+ the increment is reattempted
+
+
+ *ERROR: increment size smaller than minimum
+ best solution and residuals are in the frd file
+

@@ -1,0 +1,9 @@
+panel,d_mm,sigma_u_over_sigmaY_FE,sigma_u_over_sigmaY_CSR
+mst3,0,0.5989,NaN
+deck,0,0.7392,0.8325
+deck,2,0.7197,0.7900
+deck,4,0.6898,0.7407
+bottom,0,0.6763,0.7770
+bottom,4,0.6703,0.6700
+innerbot,0,0.6973,0.7796
+innerbot,4,0.5908,0.6533

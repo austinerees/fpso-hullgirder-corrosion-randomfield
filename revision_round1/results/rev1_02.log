@@ -1,0 +1,17 @@
+sag 0.0 {'KDE_2k_silverman': 4.185, 'KDE_2k_x0.5': 4.193, 'KDE_2k_x1.5': 4.168, 'KDE_2k_scott': 4.177, 'weibull_min_2k': 4.141, 'gumbel_l_2k': 3.76, 'KDE_50k_silverman': 4.112} p*=8.06e-04 86s
+sag 2.0 {'KDE_2k_silverman': 4.091, 'KDE_2k_x0.5': 4.102, 'KDE_2k_x1.5': 4.074, 'KDE_2k_scott': 4.085, 'weibull_min_2k': 4.085, 'gumbel_l_2k': 3.685, 'KDE_50k_silverman': 4.012} p*=7.33e-04 176s
+sag 10.0 {'KDE_2k_silverman': 3.791, 'KDE_2k_x0.5': 3.804, 'KDE_2k_x1.5': 3.771, 'KDE_2k_scott': 3.782, 'weibull_min_2k': 3.94, 'gumbel_l_2k': 3.501, 'KDE_50k_silverman': 3.71} p*=1.30e-03 252s
+sag 20.0 {'KDE_2k_silverman': 3.378, 'KDE_2k_x0.5': 3.385, 'KDE_2k_x1.5': 3.365, 'KDE_2k_scott': 3.372, 'weibull_min_2k': 3.824, 'gumbel_l_2k': 3.356, 'KDE_50k_silverman': 3.456} p*=1.79e-03 327s
+sag 50.0 {'KDE_2k_silverman': 3.146, 'KDE_2k_x0.5': 3.152, 'KDE_2k_x1.5': 3.137, 'KDE_2k_scott': 3.142, 'weibull_min_2k': 3.655, 'gumbel_l_2k': 3.176, 'KDE_50k_silverman': 3.139} p*=1.93e-03 405s
+/home/claude/w/code/hgrf/reliability.py:60: RuntimeWarning: invalid value encountered in scalar multiply
+  return Xu * Xys * Mu - (Xsw * Msw + Xw * Xnl * Mw)
+/home/claude/w/code/hgrf/reliability.py:60: RuntimeWarning: invalid value encountered in scalar add
+  return Xu * Xys * Mu - (Xsw * Msw + Xw * Xnl * Mw)
+sag inf {'KDE_2k_silverman': 2.816, 'KDE_2k_x0.5': 2.822, 'KDE_2k_x1.5': 2.806, 'KDE_2k_scott': 2.811, 'weibull_min_2k': 3.531, 'gumbel_l_2k': 3.063, 'KDE_50k_silverman': 2.857} p*=3.32e-03 484s
+hog 0.0 {'KDE_2k_silverman': 4.793, 'KDE_2k_x0.5': 4.804, 'KDE_2k_x1.5': 4.774, 'KDE_2k_scott': 4.786, 'weibull_min_2k': 4.786, 'gumbel_l_2k': 4.17, 'KDE_50k_silverman': 4.661} p*=3.86e-04 609s
+hog 2.0 {'KDE_2k_silverman': 4.682, 'KDE_2k_x0.5': 4.693, 'KDE_2k_x1.5': 4.663, 'KDE_2k_scott': 4.674, 'weibull_min_2k': 4.728, 'gumbel_l_2k': 4.096, 'KDE_50k_silverman': 4.666} p*=3.86e-04 722s
+hog 10.0 {'KDE_2k_silverman': 4.402, 'KDE_2k_x0.5': 4.418, 'KDE_2k_x1.5': 4.376, 'KDE_2k_scott': 4.389, 'weibull_min_2k': 4.523, 'gumbel_l_2k': 3.854, 'KDE_50k_silverman': 4.103} p*=7.78e-04 838s
+hog 20.0 {'KDE_2k_silverman': 3.714, 'KDE_2k_x0.5': 3.724, 'KDE_2k_x1.5': 3.696, 'KDE_2k_scott': 3.705, 'weibull_min_2k': 4.326, 'gumbel_l_2k': 3.642, 'KDE_50k_silverman': 3.758} p*=4.15e-04 945s
+hog 50.0 {'KDE_2k_silverman': 3.563, 'KDE_2k_x0.5': 3.581, 'KDE_2k_x1.5': 3.534, 'KDE_2k_scott': 3.545, 'weibull_min_2k': 4.147, 'gumbel_l_2k': 3.462, 'KDE_50k_silverman': 3.441} p*=1.82e-03 1048s
+hog inf {'KDE_2k_silverman': 3.024, 'KDE_2k_x0.5': 3.032, 'KDE_2k_x1.5': 3.011, 'KDE_2k_scott': 3.016, 'weibull_min_2k': 4.009, 'gumbel_l_2k': 3.339, 'KDE_50k_silverman': 3.057} p*=2.51e-03 1151s
+done

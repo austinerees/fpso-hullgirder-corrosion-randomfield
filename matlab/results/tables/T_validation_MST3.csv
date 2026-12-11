@@ -1,0 +1,9 @@
+model,Mu_1e8Nmm,error_vs_test_pct,complete
+FE avg,6.3956,8.77,1
+FE avg_rs3,5.6995,-3.07,1
+FE slight_rs3,5.2461,-10.78,1
+FE severe_rs3,5.2861,-10.10,1
+Smith CSR curves,6.5423,11.26,1
+Smith FE panel curves,5.5381,-5.81,1
+Test (Nishihara),5.8800,0,1
+NLFEM Shi et al. 2023,5.7400,-2.38,1

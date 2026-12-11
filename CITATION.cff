@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Code and data: Effect of spatially correlated corrosion wastage on the residual ultimate strength and reliability of an ageing FPSO hull girder"
+authors:
+  - family-names: Elakpa
+    given-names: Augustine Ada
+    orcid: "https://orcid.org/0009-0006-3432-4443"
+    affiliation: "Department of Marine and Offshore Engineering, Rivers State University"
+  - family-names: Morrison
+    given-names: Inegiyemiema
+    affiliation: "Department of Marine and Offshore Engineering, Rivers State University"
+license: MIT
+repository-code: "https://github.com/austinerees/fpso-hullgirder-corrosion-randomfield"
+date-released: 2026-12-11
