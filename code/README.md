@@ -31,7 +31,7 @@ interrupted run resumes). All random seeds are fixed (derived deterministically 
 Fig01 section · Fig02 realisations · Fig03 moment–curvature · Fig04 Mu bands vs Lc · Fig05 COV vs Lc ·
 Fig06 histograms · Fig07 reliability · Fig08 non-conservativeness map · Fig09 collapse sequence · Fig10 patch ·
 FigA1 validation/convergence. Tables 4, 5, A.1, A.2 are produced from `results/stage2_checks.json` and
-`results/summary.json` (the manuscript build scripts are not in the public repository). Figure numbers above refer to the original submission; the figures of the revised manuscript are in `../revision_round1/figures/`.
+`results/summary.json` (the manuscript build scripts are not in the public repository). Figure numbers above refer to the original submission; the figures of the current manuscript are in `../extended_analyses/figures/`.
 
 ## Placeholders for owner data
 * `hgrf/fpso.py` – replace the representative scantlings/tc by vessel data if available.

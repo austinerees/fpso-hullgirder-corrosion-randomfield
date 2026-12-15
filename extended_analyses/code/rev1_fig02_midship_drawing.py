@@ -1,4 +1,4 @@
-"""Figure 2 (revised): (A) engineering drawing of the starboard half of the representative midship
+"""Figure 2: (A) engineering drawing of the starboard half of the representative midship
 section with dimensions, plate thicknesses, longitudinal profiles, spacings, steel grades and tanks;
 (B) Smith-method discretisation of the full section.  All geometry is read from hgrf.fpso (the
 solver input), so the drawing is the analysed model, not a re-typed copy."""

@@ -1,4 +1,4 @@
-"""Shared set-up for the revision-round-1 runs. Imports the ORIGINAL, unmodified hgrf
+"""Shared set-up for the extended analyses. Imports the ORIGINAL, unmodified hgrf
 library and run_all configuration (seeds, cases) from ../../code."""
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__))

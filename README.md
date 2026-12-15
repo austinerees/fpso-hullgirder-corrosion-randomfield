@@ -31,9 +31,9 @@ No value in the paper was typed in by hand. Each one is read from the result fil
 | `code/hgrf/` | Core Python package: `fpso.py` (section, scantlings, *t*c, rule loads), `les.py` (CSR LES curves), `smith.py` (Smith solver, Numba-parallel), `rf.py` (two-level random field, KL, LHS), `reliability.py` (limit state, Gumbel wave moment, KDE, FORM, importance sampling, bootstrap), `benchmarks.py` (MST-3 data) |
 | `code/` | Main-study scripts: `stage2_checks.py` (verification, MST-3, discretisation, KL, MC convergence), `run_all.py` (all Monte Carlo cases and reliability, including the sensitivity cases), `analyses_extra.py` (patch scenarios, collapse sequences), `robustness_kd.py` and `robustness_kd_sync.py` (effective-width bias, Table A.4), `make_figures.py`, `reproduce_all.py` / `.sh` |
 | `code/results/` | Stored results of the main study (JSON, NPZ, NPY, logs) |
-| `revision_round1/code/` | Revision-round scripts: reproduction check, extended *L*c sweep (15–100 m), 50 000-sample tail check, compilation, figures of the revised paper |
-| `revision_round1/results/` | Stored revision results |
-| `revision_round1/figures/` | Figures 1–6, 8, 9 and B.1 (SVG, PDF, 600 dpi PNG and TIFF) |
+| `extended_analyses/code/` | Extended analyses: reproduction check, extended *L*c sweep (15–100 m), 50 000-sample tail check, compilation, figures of the paper |
+| `extended_analyses/results/` | Stored results of the extended analyses |
+| `extended_analyses/figures/` | Figures 1–6, 8, 9 and B.1 (SVG, PDF, 600 dpi PNG and TIFF) |
 | `tools/` | `make_tables.py` (all result tables as CSV), `export_fig_data_sjmr.py` (data file for Figures 7, 10, 11, A.1), `kl_degeneracy.py` (diagnostic, Section 8) |
 | `tables/` | CSV tables written by `tools/make_tables.py` |
 | `matlab/` | Independent MATLAB R2024b / GNU Octave implementation (`core/`, `analysis/`, `viz/`), the figure script for Figures 7, 10, 11 and A.1–A.4 (`sjmr/`), FE model generators and post-processing (`fe/`), FE input decks and solver output (`fe/runs/`), and MATLAB results (`results/`). Details: `matlab/README_MATLAB.md` |
@@ -62,7 +62,7 @@ python reproduce_everything.py --cached
 
 This command:
 
-1. recomputes four stored Monte Carlo cases and compares them with the stored samples (`revision_round1/results/rev1_00_reproduction_check.json`);
+1. recomputes four stored Monte Carlo cases and compares them with the stored samples (`extended_analyses/results/rev1_00_reproduction_check.json`);
 2. rebuilds all figures and the figure data from the stored results;
 3. writes every result table to `tables/`.
 
@@ -81,8 +81,8 @@ This deletes the stored Monte Carlo results and recomputes them. It covers about
 | 3 | `code/analyses_extra.py` | Patch scenarios (Figure 11) and collapse sequences (Figure 10) | < 1 min |
 | 4 | `code/make_figures.py`, `make_graphical_abstract.py` | Figures of the original submission | < 1 min |
 | 5 | `code/robustness_kd.py` (× 2), `code/robustness_kd_sync.py` (× 2) | Effective-width bias study, KD = 1.00 and 0.75; the `_sync` runs use the same seeds and reliability settings as Table 5 (Table A.4) | about 4 min |
-| 6 | `revision_round1/code/rev1_01_extended_sweep.py` | *L*c = 15, 20, 50, 100 m (base and spatial-only models) | 16 min |
-| 7 | `revision_round1/code/rev1_02_tail_verification.py` | 12 × 50 000-sample tail check with bandwidth and parametric-fit variants (Appendix B) | about 20 min |
+| 6 | `extended_analyses/code/rev1_01_extended_sweep.py` | *L*c = 15, 20, 50, 100 m (base and spatial-only models) | 16 min |
+| 7 | `extended_analyses/code/rev1_02_tail_verification.py` | 12 × 50 000-sample tail check with bandwidth and parametric-fit variants (Appendix B) | about 20 min |
 | 8 | `rev1_03_compile.py`, `rev1_04_figures.py`, `rev1_05_tail_figure.py`, `rev1_fig0*.py` | Compiled results (`rev1_compiled.json`) and Figures 1–6, 8, 9, B.1 | about 2 min |
 | 9 | `tools/export_fig_data_sjmr.py`, `tools/make_tables.py` | Figure data for MATLAB; all tables as CSV | < 1 min |
 |  | **Total** |  | **about 1 h 20 min** |
@@ -115,21 +115,21 @@ Alternatively, set `STEP_FE_RUN = true` in `matlab/RUN_ALL.m`. This rewrites all
 
 | Item | Script | Result file(s) |
 |---|---|---|
-| Figure 1 (workflow) | `revision_round1/code/rev1_fig01_workflow.py` | – |
-| Figure 2 (section, discretisation) | `revision_round1/code/rev1_fig02_midship_drawing.py` | `code/hgrf/fpso.py` |
-| Figures 3 and 4 | `revision_round1/code/rev1_fig03_04.py` | `code/results/extra.json` |
-| Figures 5, 6, 8, 9 | `revision_round1/code/rev1_04_figures.py` | `revision_round1/results/rev1_compiled.json` |
+| Figure 1 (workflow) | `extended_analyses/code/rev1_fig01_workflow.py` | – |
+| Figure 2 (section, discretisation) | `extended_analyses/code/rev1_fig02_midship_drawing.py` | `code/hgrf/fpso.py` |
+| Figures 3 and 4 | `extended_analyses/code/rev1_fig03_04.py` | `code/results/extra.json` |
+| Figures 5, 6, 8, 9 | `extended_analyses/code/rev1_04_figures.py` | `extended_analyses/results/rev1_compiled.json` |
 | Figures 7, 10, 11, A.1 | `matlab/sjmr/make_figures_sjmr.m` (Python twin: `code/make_figures.py`) | `matlab/sjmr/fig_data_sjmr.mat` ← `tools/export_fig_data_sjmr.py` ← `code/results/*` |
 | Figures A.2, A.3, A.4 | `matlab/viz/make_figures_matlab.m` (FigM03, FigM04, FigM05) | `matlab/results/fe_*.mat` ← `matlab/fe/runs/*.dat` |
-| Figure B.1 | `revision_round1/code/rev1_05_tail_figure.py` | `revision_round1/results/tail_verification.json` |
+| Figure B.1 | `extended_analyses/code/rev1_05_tail_figure.py` | `extended_analyses/results/tail_verification.json` |
 | Tables 1 and 2 (inputs) | – | `code/hgrf/fpso.py`, `matlab/core/hg_fpso_section.m` |
 | Table 3 (inputs) | – | `code/hgrf/reliability.py`, `code/run_all.py` (CFG) |
 | Table 4, Table A.2 | `tools/make_tables.py` | `code/results/stage2_checks.json`, `matlab/results/tables/T_validation_MST3.csv` |
-| Table 5, Table A.1 | `tools/make_tables.py` | `revision_round1/results/rev1_compiled.json`, `code/results/stage2_checks.json` |
+| Table 5, Table A.1 | `tools/make_tables.py` | `extended_analyses/results/rev1_compiled.json`, `code/results/stage2_checks.json` |
 | Table A.3 | `matlab/analysis/run_tableA4_R2024b.m` | `matlab/results/tables/T_results_25y_R2024b.csv` |
 | Table A.4 | `tools/make_tables.py` | `code/results/robust_kd1.00_sync.json`, `code/results/robust_kd0.75_sync.json` |
-| Table B.1 | `tools/make_tables.py` | `revision_round1/results/tail_verification.json` |
-| *L*c\*, ages at which *β* < 3.09, data of the Figure 9 map | `tools/make_tables.py` → `tables/key_numbers.csv`, `tables/Fig9_map_data.json` | `revision_round1/results/rev1_compiled.json` |
+| Table B.1 | `tools/make_tables.py` | `extended_analyses/results/tail_verification.json` |
+| *L*c\*, ages at which *β* < 3.09, data of the Figure 9 map | `tools/make_tables.py` → `tables/key_numbers.csv`, `tables/Fig9_map_data.json` | `extended_analyses/results/rev1_compiled.json` |
 
 ## 6. Finite-element models: software, models and how they were used
 

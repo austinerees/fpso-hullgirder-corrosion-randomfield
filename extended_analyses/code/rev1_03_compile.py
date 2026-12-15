@@ -1,4 +1,4 @@
-"""Compile production (original) + extended-sweep results into one table set used by the revised
+"""Compile production (original) + extended-sweep results into one table set used by the
 figures, Table 5, Table A.2 and the manuscript text.  No number is typed by hand."""
 import json, os, numpy as np
 from rev1_common import RES, CODE

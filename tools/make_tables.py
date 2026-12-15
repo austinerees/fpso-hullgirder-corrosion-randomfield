@@ -5,10 +5,10 @@ read directly from the stored solver outputs.  No numbers are typed in by hand.
 
 Sources
   Table 4, Table A.2 : code/results/stage2_checks.json            (code/stage2_checks.py)
-  Table 5, Table A.1 : revision_round1/results/rev1_compiled.json  (rev1_03_compile.py <- run_all.py + rev1_01)
+  Table 5, Table A.1 : extended_analyses/results/rev1_compiled.json  (rev1_03_compile.py <- run_all.py + rev1_01)
   Table A.3          : matlab/results/tables/T_results_25y_R2024b.csv (matlab/analysis/run_tableA4_R2024b.m)
   Table A.4          : code/results/robust_kd1.00_sync.json, robust_kd0.75_sync.json (code/robustness_kd_sync.py)
-  Table B.1          : revision_round1/results/tail_verification.json + rev1_compiled.json (rev1_02_tail_verification.py)
+  Table B.1          : extended_analyses/results/tail_verification.json + rev1_compiled.json (rev1_02_tail_verification.py)
   key_numbers.csv    : L_c*, ages at which beta < 3.09, CSR-conservatism map (rev1_compiled.json)
 Tables 1-3 are model inputs; they are defined in code/hgrf/fpso.py (scantlings, t_c) and
 code/hgrf/reliability.py (random variables) and are not computed results.
@@ -18,9 +18,9 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "tables"; OUT.mkdir(exist_ok=True)
 INF = float("inf"); fl = lambda x: INF if str(x).lower() in ("inf", "infinity") else float(x)
 lab = lambda L: "inf" if fl(L) == INF else f"{fl(L):g}"
-J = json.load(open(ROOT / "revision_round1/results/rev1_compiled.json"))
+J = json.load(open(ROOT / "extended_analyses/results/rev1_compiled.json"))
 S2 = json.load(open(ROOT / "code/results/stage2_checks.json"))
-TV = json.load(open(ROOT / "revision_round1/results/tail_verification.json"))
+TV = json.load(open(ROOT / "extended_analyses/results/tail_verification.json"))
 
 def write(name, head, rows):
     with open(OUT / name, "w", newline="", encoding="utf-8") as f:

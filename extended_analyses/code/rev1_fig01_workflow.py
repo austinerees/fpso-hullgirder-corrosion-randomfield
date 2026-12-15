@@ -1,4 +1,4 @@
-"""Figure 1 (revised): research workflow with harmonised notation and the revised section numbers."""
+"""Figure 1: research workflow and section numbers of the paper."""
 import os, json
 from figstyle import plt, save
 import matplotlib.patches as mp

@@ -1,4 +1,4 @@
-"""Revised Figures 5, 6, 8 and 9 regenerated from the compiled solver outputs (rev1_compiled.json),
+"""Figures 5, 6, 8 and 9 regenerated from the compiled solver outputs (rev1_compiled.json),
 extended sweep Lc = 0, 0.5, 1, 2, 5, 10, 15, 20, 50, 100 m and infinity."""
 import json, os, numpy as np
 from figstyle import plt, save
