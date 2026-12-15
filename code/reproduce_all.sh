@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Reproduces every number, table and figure of the manuscript (about 35 min on 2 CPU cores).
 set -e
 cd "$(dirname "$0")"

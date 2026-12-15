@@ -1,4 +1,4 @@
-﻿# ETH_HullGirder — MATLAB + code_aster implementation
+# ETH_HullGirder — MATLAB + code_aster implementation
 
 MATLAB toolbox (also runs in GNU Octave ≥ 8) that re-implements the whole study: the IACS-CSR Smith method,
 two-level lognormal random-field wastage, Monte Carlo, reliability (FORM + importance sampling), every 2-D

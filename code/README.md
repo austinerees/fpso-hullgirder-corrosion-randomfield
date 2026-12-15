@@ -1,4 +1,4 @@
-﻿# hgrf — random-field progressive-collapse analysis of a corroded FPSO hull girder
+# hgrf — random-field progressive-collapse analysis of a corroded FPSO hull girder
 
 Code and data for the manuscript *"Effect of Spatially Correlated Corrosion Wastage on the Residual Ultimate
 Strength and Reliability of an Ageing Floating Production, Storage and Offloading Hull Girder"* (Pomorstvo – Scientific Journal of Maritime Research, under review).

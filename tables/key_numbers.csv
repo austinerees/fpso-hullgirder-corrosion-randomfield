@@ -1,0 +1,16 @@
+quantity,value
+Lc_star_sag_m,10.1
+Lc_star_over_halfB_sag,0.42
+Lc_star_hog_m,10.8
+Lc_star_over_halfB_hog,0.45
+age_beta_below_3.09_sag_Lc0.0,
+age_beta_below_3.09_sag_Lc0.5,
+age_beta_below_3.09_sag_Lc1.0,
+age_beta_below_3.09_sag_Lc2.0,
+age_beta_below_3.09_sag_Lc5.0,
+age_beta_below_3.09_sag_Lc10.0,
+age_beta_below_3.09_sag_Lc15.0,28.581860855034734
+age_beta_below_3.09_sag_Lc20.0,27.768702147316183
+age_beta_below_3.09_sag_Lc50.0,25.450858652622543
+age_beta_below_3.09_sag_Lc100.0,23.210486628307304
+age_beta_below_3.09_sag_Lcinf,23.732701806242716

@@ -1,0 +1,10 @@
+check,quantity,result
+Plastic limit,"Mu,EP/Mp - 1",-0.017 %
+Elastic slope,M/(EI kappa) at small kappa,1.0000
+Zero wastage,"max |Mu/Mu,intact - 1|",0.0e+00 %
+Lc -> inf vs uniform,max relative difference,6.7e-16
+Discretisation,356-561 elements,max 0.011 %
+MC sample size,"2000 vs 6000, max |d mean| / |d COV|",0.06 % / 1.4 %
+Validation,"MST-3, Smith (CSR curves) Mu vs test",+11.3 %
+Validation,"MST-3, FE avg_rs3 Mu vs test",-3.1 %
+Validation,"MST-3, Smith FE panel curves Mu vs test",-5.8 %

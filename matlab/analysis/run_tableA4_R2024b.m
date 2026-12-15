@@ -1,4 +1,4 @@
-﻿% RUN_TABLEA4_R2024B  Table A.4 of the SJMR manuscript computed natively in MATLAB R2024b:
+% RUN_TABLEA4_R2024B  Table A.4 of the SJMR manuscript computed natively in MATLAB R2024b:
 %  25-year base cases (two-level field, delta_G = 0.3, delta_S = 0.4, exponential kernel, 2000 LHS
 %  realisations, seeds from hg_seed('base','age',25,Lc,'exp')), Smith method with the CSR curves and with
 %  the finite-element-calibrated curves (results/fe_les.mat).  The CSR and FE columns use the SAME wastage

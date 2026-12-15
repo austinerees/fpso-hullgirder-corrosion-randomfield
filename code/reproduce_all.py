@@ -1,4 +1,4 @@
-﻿"""Cross-platform one-command reproduction (Windows / Linux / macOS).
+"""Cross-platform one-command reproduction (Windows / Linux / macOS).
 
     python reproduce_all.py            # FULL: recompute everything from scratch (~35-60 min, 2+ cores)
     python reproduce_all.py --cached   # reuse results/ shipped with the package; regenerate figures + manuscript (~3 min)
